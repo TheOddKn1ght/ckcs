@@ -1,0 +1,56 @@
+name: Check and package
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+        with:
+          bun-version: 1.4.2
+      - name: Install Rust
+        run: rustup toolchain install 1.99.0 --profile minimal --component rustfmt --component clippy
+      - name: Select Rust
+        run: rustup default 1.99.0
+      - name: Install Linux system libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libasound2-dev patchelf
+      - name: Install locked JS dependencies without scripts
+        run: bun install --frozen-lockfile --ignore-scripts
+      - name: Verify release ages for every locked package
+        run: bun run check:dependencies
+      - name: Check known JS vulnerabilities
+        run: bun audit
+      - name: Frontend tests and build
+        run: |
+          bun test
+          bun run build
+      - name: Rust checks and tests
+        run: |
+          cargo fmt --manifest-path src-tauri/Cargo.toml --check
+          cargo clippy --locked --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings
+          cargo test --locked --manifest-path src-tauri/Cargo.toml
+      - name: Package macOS
+        if: runner.os == 'macOS'
+        run: bun run desktop:build -- --bundles app --ci -- --locked
+      - name: Package Windows
+        if: runner.os == 'Windows'
+        run: bun run desktop:build -- --bundles nsis --ci -- --locked
+      - name: Package Linux
+        if: runner.os == 'Linux'
+        run: bun run desktop:build -- --bundles deb,appimage --ci -- --locked
+      - name: Preserve unsigned test builds
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: CKCS-${{ runner.os }}
+          path: src-tauri/target/release/bundle/
+          if-no-files-found: error

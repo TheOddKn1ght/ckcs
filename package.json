@@ -1,0 +1,27 @@
+{
+  "name": "ckcs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "bun run typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "check:dependencies": "bun scripts/check-dependencies.ts",
+    "tauri": "tauri",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build",
+    "check:rust": "cargo check --locked --manifest-path src-tauri/Cargo.toml",
+    "test:rust": "cargo test --locked --manifest-path src-tauri/Cargo.toml",
+    "icons": "bun scripts/generate-icons.ts"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  }
+}
