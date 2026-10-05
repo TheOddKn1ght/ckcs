@@ -1,4 +1,4 @@
-export type Preset = 'clicky' | 'tactile' | 'deep' | 'cream' | 'topre' | 'buckling' | 'alpaca' | 'bluealps' | 'redink' | 'mxblack' | 'mxbrown' | 'turquoise';
+export type Preset = 'clicky' | 'tactile' | 'deep' | 'cream' | 'topre' | 'buckling' | 'alpaca' | 'bluealps' | 'redink' | 'mxblack' | 'mxbrown' | 'turquoise' | 'mxblue';
 export type Theme = 'system' | 'light' | 'dark';
 export function resolveTheme(theme: Theme, systemDark: boolean): 'light' | 'dark' { return theme === 'system' ? (systemDark ? 'dark' : 'light') : theme; }
 export interface Settings { enabled: boolean; preset: Preset; volume: number; launchAtLogin: boolean; theme: Theme }
@@ -15,6 +15,7 @@ export const presets: { id: Preset; name: string; switchName: string; descriptio
   { id: 'bluealps', name: 'Blue Alps', switchName: 'SKCM Blue Alps', description: 'Distinct, crisp clicks.' },
   { id: 'redink', name: 'Red Ink', switchName: 'Gateron Red Ink', description: 'Clean linear taps.' },
   { id: 'mxblack', name: 'MX Black', switchName: 'Cherry MX Black', description: 'Firm linear taps.' },
+  { id: 'mxblue', name: 'MX Blue', switchName: 'Cherry MX Blue', description: 'Bright, sharp clicks.' },
   { id: 'mxbrown', name: 'MX Brown', switchName: 'Cherry MX Brown', description: 'Light tactile taps.' },
   { id: 'turquoise', name: 'Tealios', switchName: 'Turquoise Tealios', description: 'Smooth linear taps.' },
 ];

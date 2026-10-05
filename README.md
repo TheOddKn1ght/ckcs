@@ -8,12 +8,13 @@ telemetry, or runtime downloads.
 
 ## Use
 
-Open CKCS, choose one of **12 recorded presets**, and adjust the volume.
+Open CKCS, choose one of **13 recorded presets**, and adjust the volume.
 Clicky, Tactile, Deep, Cream, Topre, Buckling, Alpaca, Blue Alps, Red Ink,
-MX Black, MX Brown, and Tealios are included.
+MX Black, MX Blue, MX Brown, and Tealios are included.
 **Preview** previews a short sequence, even when keyboard sounds are muted.
 Press and release have separate recordings; holding a key does not repeat them.
-Space, Enter, and Backspace have their own recordings.
+Space, Enter, and Backspace have their own recordings except in MX Blue,
+which uses its generic recordings for these keys.
 
 Closing the settings window keeps CKCS in the tray/menu bar. Use the tray menu
 to mute, reopen settings, or quit. Launching CKCS again reopens the existing

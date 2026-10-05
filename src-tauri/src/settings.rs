@@ -17,6 +17,7 @@ pub enum Preset {
     MxBlack,
     MxBrown,
     Turquoise,
+    MxBlue,
 }
 impl Preset {
     pub fn index(self) -> usize {
@@ -33,10 +34,11 @@ impl Preset {
             Self::MxBlack => 9,
             Self::MxBrown => 10,
             Self::Turquoise => 11,
+            Self::MxBlue => 12,
         }
     }
 }
-pub const PRESET_COUNT: usize = 12;
+pub const PRESET_COUNT: usize = 13;
 #[derive(Clone, Copy, Debug, Default, Serialize, Deserialize, PartialEq)]
 #[serde(rename_all = "lowercase")]
 pub enum Theme {
@@ -145,6 +147,7 @@ mod tests {
             Preset::MxBlack,
             Preset::MxBrown,
             Preset::Turquoise,
+            Preset::MxBlue,
         ] {
             for theme in [Theme::System, Theme::Light, Theme::Dark] {
                 let settings = Settings {

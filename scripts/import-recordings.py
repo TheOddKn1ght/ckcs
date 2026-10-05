@@ -5,7 +5,13 @@ Only recordings and their license are read; upstream code is never executed.
 import hashlib, io, json, pathlib, subprocess, sys, tarfile, tempfile, wave
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 COMMIT = 'ba103f3b0afa9dab80447aa2e7e2ed80b6bd80e4'
-PRESETS = {'clicky': 'boxnavy', 'tactile': 'holypanda', 'deep': 'blackink', 'cream': 'cream', 'topre': 'topre', 'buckling': 'buckling', 'alpaca': 'alpaca', 'bluealps': 'bluealps', 'redink': 'redink', 'mxblack': 'mxblack', 'mxbrown': 'mxbrown', 'turquoise': 'turquoise'}
+PRESETS = {'clicky': 'boxnavy', 'tactile': 'holypanda', 'deep': 'blackink', 'cream': 'cream', 'topre': 'topre', 'buckling': 'buckling', 'alpaca': 'alpaca', 'bluealps': 'bluealps', 'redink': 'redink', 'mxblack': 'mxblack', 'mxbrown': 'mxbrown', 'turquoise': 'turquoise', 'mxblue': 'mxblue'}
+def source_path(source, phase, name):
+    # Upstream MX Blue has generic recordings only, including for special keys.
+    if source == 'mxblue' and name in ['SPACE', 'ENTER', 'BACKSPACE']:
+        name = 'GENERIC_R0' if phase == 'press' else 'GENERIC'
+    return f'src/assets/audio/{source}/{phase}/{name}.mp3'
+
 manifest = {'repository': 'https://github.com/tplai/kbsim', 'commit': COMMIT,
             'license': 'MIT', 'conversion': 'FFmpeg: mono 48 kHz signed 16-bit PCM; leading silence trimmed at 0.002 amplitude with 1 ms padding', 'files': []}
 with tarfile.open(sys.argv[1], 'r:gz') as archive, tempfile.TemporaryDirectory(prefix='ckcs-recordings-') as temp:
@@ -15,14 +21,14 @@ with tarfile.open(sys.argv[1], 'r:gz') as archive, tempfile.TemporaryDirectory(p
         for phase in ['press', 'release']:
             names = [f'GENERIC_R{i}' for i in range(5)] if phase == 'press' else ['GENERIC']
             for name in names + ['SPACE', 'ENTER', 'BACKSPACE']:
-                archive.getmember(prefix + f'src/assets/audio/{source}/{phase}/{name}.mp3')
+                archive.getmember(prefix + source_path(source, phase, name))
     license_bytes = archive.extractfile(prefix + 'LICENSE.md').read()
     (ROOT/'src-tauri/assets/KBSIM-LICENSE.txt').write_bytes(license_bytes)
     for preset, source in PRESETS.items():
         for phase in ['press', 'release']:
             names = [f'GENERIC_R{i}' for i in range(5)] if phase == 'press' else ['GENERIC']
             for name in names + ['SPACE', 'ENTER', 'BACKSPACE']:
-                upstream = f'src/assets/audio/{source}/{phase}/{name}.mp3'
+                upstream = source_path(source, phase, name)
                 raw = archive.extractfile(prefix + upstream).read()
                 mp3 = pathlib.Path(temp)/'input.mp3'; mp3.write_bytes(raw)
                 wav = pathlib.Path(temp)/'output.wav'

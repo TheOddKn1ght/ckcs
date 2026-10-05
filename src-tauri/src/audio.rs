@@ -84,6 +84,7 @@ fn load_bank() -> Result<Bank, String> {
         samples!("mxblack"),
         samples!("mxbrown"),
         samples!("turquoise"),
+        samples!("mxblue"),
     ];
     let mut bank: Bank = std::array::from_fn(|_| std::array::from_fn(|_| Vec::new()));
     for (p, preset) in bytes.iter().enumerate() {
@@ -322,14 +323,22 @@ mod tests {
     #[test]
     fn all_recordings_decode_and_are_distinct() {
         let bank = load_bank().unwrap();
-        for preset in &bank {
+        for (index, preset) in bank.iter().enumerate() {
             for sample in preset {
                 assert!(sample.len() > 48);
                 assert!(sample.iter().any(|v| v.abs() > 0.002));
             }
-            assert_ne!(preset[0], preset[5]);
-            assert_ne!(preset[5], preset[6]);
-            assert_ne!(preset[6], preset[7]);
+            if index == crate::settings::Preset::MxBlue.index() {
+                for special in 5..8 {
+                    assert_eq!(preset[0], preset[special]);
+                    assert_eq!(preset[8], preset[special + 4]);
+                }
+                assert_ne!(preset[0], preset[8]);
+            } else {
+                assert_ne!(preset[0], preset[5]);
+                assert_ne!(preset[5], preset[6]);
+                assert_ne!(preset[6], preset[7]);
+            }
         }
         for a in 0..bank.len() {
             for b in a + 1..bank.len() {

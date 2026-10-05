@@ -73,3 +73,15 @@ instructions were omitted after automatic approval review rejected their
 addition because of session-wide access to sensitive keystrokes. CKCS detects
 missing permissions, provides a retry action, and never installs rules,
 changes group membership, or runs as root.
+
+## Cherry MX Blue — 2026-10-05
+
+- Added the thirteenth preset using the same pinned MIT kbsim source.
+- MX Blue supplies five generic press recordings and one generic release.
+  Space, Enter, and Backspace reuse its generic recordings, matching the source
+  pack. Provenance includes 156 playback files, including these fallback copies.
+- All 4 Bun tests and 13 Rust tests passed. Checks include recording hashes,
+  audio decoding/fallbacks, and preset/theme preference serialization.
+- TypeScript check, Vite production build, and locked optimized macOS `.app`
+  build passed. No dependencies were added.
+- Physical typing/playback and Windows/Linux runtime were not exercised in this run.
