@@ -43,6 +43,7 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
     private var loginMessage: String?
     private let sound: SoundPlayer
     private var statusItem: NSStatusItem?
+    private let presetPopover = NSPopover()
     private lazy var keyboard = KeyboardMonitor(
         onSound: { [weak self] sample in
             guard let self else { return }
@@ -78,6 +79,10 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
         sound.stopPreview()
     }
 
+    func menuWillOpen(_ menu: NSMenu) {
+        if presetPopover.isShown { presetPopover.close() }
+    }
+
     func menuNeedsUpdate(_ menu: NSMenu) {
         keyboard.refresh()
         sound.refresh()
@@ -102,9 +107,9 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
         }
 
         menu.addItem(.separator())
-        menu.addItem(presetMenu(title: "Preset: \(settings.preset.title)", selector: #selector(selectPreset)))
+        menu.addItem(action("Preset: \(settings.preset.title)…", #selector(showPresetPicker)))
         menu.addItem(action("Preview \(settings.preset.title)", #selector(previewCurrent)))
-        menu.addItem(presetMenu(title: "Preview Another Preset", selector: #selector(previewPreset)))
+        menu.addItem(previewMenu())
         menu.addItem(volumeItem())
 
         menu.addItem(.separator())
@@ -139,7 +144,8 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
         return item
     }
 
-    private func presetMenu(title: String, selector: Selector) -> NSMenuItem {
+    private func previewMenu() -> NSMenuItem {
+        let title = "Preview Another Preset"
         let root = NSMenuItem(title: title, action: nil, keyEquivalent: "")
         let menu = NSMenu(title: title)
         let groups = [("Recorded Switches", false), ("Tuned Variations", true)]
@@ -147,9 +153,8 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
             let category = NSMenuItem(title: groupTitle, action: nil, keyEquivalent: "")
             let submenu = NSMenu(title: groupTitle)
             for preset in Preset.allCases where preset.isVariation == isVariation {
-                let item = action(preset.title, selector)
+                let item = action(preset.title, #selector(previewPreset))
                 item.representedObject = preset.rawValue
-                if selector == #selector(selectPreset) && preset == settings.preset { item.state = .on }
                 submenu.addItem(item)
             }
             category.submenu = submenu
@@ -213,15 +218,24 @@ private final class MenuController: NSObject, NSApplicationDelegate, NSMenuDeleg
         updateIcon()
     }
 
-    @objc private func selectPreset(_ item: NSMenuItem) {
-        guard let id = item.representedObject as? String, let preset = Preset(rawValue: id),
-              preset != settings.preset else { return }
+    @objc private func showPresetPicker() {
+        guard let button = statusItem?.button else { return }
+        presetPopover.behavior = .transient
+        presetPopover.contentViewController = PresetPicker(preset: settings.preset) { [weak self] preset in
+            self?.selectPreset(preset) ?? preset
+        }
+        presetPopover.show(relativeTo: button.bounds, of: button, preferredEdge: .minY)
+    }
+
+    private func selectPreset(_ preset: Preset) -> Preset {
+        guard preset != settings.preset else { return preset }
         var next = settings
         next.preset = preset
         if save(next) {
             keyboard.reset()
             sound.preview(preset: preset)
         }
+        return settings.preset
     }
 
     @objc private func changeVolume(_ slider: NSSlider) {
