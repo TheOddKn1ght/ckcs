@@ -1,0 +1,2000 @@
+{
+  "repository": "https://github.com/tplai/kbsim",
+  "commit": "ba103f3b0afa9dab80447aa2e7e2ed80b6bd80e4",
+  "license": "MIT",
+  "conversion": "FFmpeg: mono 48 kHz signed 16-bit PCM; leading silence trimmed at 0.002 amplitude with 1 ms padding",
+  "files": [
+    {
+      "path": "sounds/clicky/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/boxnavy/press/GENERIC_R0.mp3",
+      "sourceSha256": "6b5bc813e28e3a6033d6d1f78708beddfa0316c34a28931a331e0d48f8881384",
+      "sha256": "49ad55a4e2449c07b08dfef03e4005530c7eae141c076ffffef6ec053673c2be"
+    },
+    {
+      "path": "sounds/clicky/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/boxnavy/press/GENERIC_R1.mp3",
+      "sourceSha256": "aa06cf30fd1d07ca596b6c121197cb7e1f87e863ba154b871fb55ca14409c00b",
+      "sha256": "1f7025cd023cf4581f4da6b2e926982da9468d55192bb3901dd6d5a8e25a359e"
+    },
+    {
+      "path": "sounds/clicky/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/boxnavy/press/GENERIC_R2.mp3",
+      "sourceSha256": "46f158f5fe4d42d92bb65da292a789cbdfd547512f9a40da52bbf693fe861d8f",
+      "sha256": "2314447c03df39bdd8046a0dd65af90e2794b3914ba2898fc3ece9e4b9166c6e"
+    },
+    {
+      "path": "sounds/clicky/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/boxnavy/press/GENERIC_R3.mp3",
+      "sourceSha256": "e04c92c2a828ca3cb41fd8b00b885bb9774fb66e91bee55d1e8826924dadbed6",
+      "sha256": "80df10ec9b40fa1281635b548458865ff1d5a52165c57eee4c6d693c34ca69df"
+    },
+    {
+      "path": "sounds/clicky/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/boxnavy/press/GENERIC_R4.mp3",
+      "sourceSha256": "1767006a74c888863e85524e87dd28e212ab6804b9d3e86525c763b272af8214",
+      "sha256": "0c32f712140e0d3bbb3c5e733ed89bae7fcec4e4e9abeb105275969c3ec367ba"
+    },
+    {
+      "path": "sounds/clicky/press/SPACE.wav",
+      "source": "src/assets/audio/boxnavy/press/SPACE.mp3",
+      "sourceSha256": "d0fd3687fc20e6f5c41230faab49c357d6424763223a650b5f9ec51a4186314f",
+      "sha256": "752ed432924b48dd3b489b8d09556755a976f80d482f67b4c119fdbf456b3409"
+    },
+    {
+      "path": "sounds/clicky/press/ENTER.wav",
+      "source": "src/assets/audio/boxnavy/press/ENTER.mp3",
+      "sourceSha256": "4af30083ecba8f88b0a4899a245221d91fbc0e83672020b30ebf5be3134916bb",
+      "sha256": "f51b5aa4d8d513bb3f11330b160c2b8fbdec0721db62309d59a940b02d96ae85"
+    },
+    {
+      "path": "sounds/clicky/press/BACKSPACE.wav",
+      "source": "src/assets/audio/boxnavy/press/BACKSPACE.mp3",
+      "sourceSha256": "55ea605789316cf93a38a8ee91a58d80f87bdc3660669fb0b251f7f8632578c3",
+      "sha256": "f4bff94961e2902d2ead96dae02796adc305b28238fb384b4c30e11a4f3b877d"
+    },
+    {
+      "path": "sounds/clicky/release/GENERIC.wav",
+      "source": "src/assets/audio/boxnavy/release/GENERIC.mp3",
+      "sourceSha256": "960426e10dd1a9013fe86b8d853428eb75fca3f201c5b0a02bd8301b7e334d22",
+      "sha256": "cf23f979de8b98d5ecbf393652a0d8a878258b276a4caf9d93043c4b44ce6d72"
+    },
+    {
+      "path": "sounds/clicky/release/SPACE.wav",
+      "source": "src/assets/audio/boxnavy/release/SPACE.mp3",
+      "sourceSha256": "ac626b52ea9e6003c2d49e131275aacf1e4d577c46f1bd3978d39f146acad78e",
+      "sha256": "7ee58adb2ee1d1db4c985c04430a79e10c678a3fc39d0647a5e12bafadebe651"
+    },
+    {
+      "path": "sounds/clicky/release/ENTER.wav",
+      "source": "src/assets/audio/boxnavy/release/ENTER.mp3",
+      "sourceSha256": "85120e10bbf88ec47fc11558122860892d4220e6cc9d19bba0b0a4cb184e1347",
+      "sha256": "e087a13a831e8cc56985973dcd91ac543691150f85a4b7305268c5e71c60b08e"
+    },
+    {
+      "path": "sounds/clicky/release/BACKSPACE.wav",
+      "source": "src/assets/audio/boxnavy/release/BACKSPACE.mp3",
+      "sourceSha256": "f353c9053eb474eb193d1fd4aa61ee6d77ba12020923d3153f4a5b1cc34678a6",
+      "sha256": "2d9e2d55e3b12f1dc867660f3c42a4b1d8ebb8721dbcb8223f94b0c344241f98"
+    },
+    {
+      "path": "sounds/tactile/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/holypanda/press/GENERIC_R0.mp3",
+      "sourceSha256": "79b2811f3061c406ac9dcf802ae83d68f5fac78f8ed588a515e2550d2fcd05df",
+      "sha256": "eb76a86df95a358b05c57a48b48492824eadd6d3556c6d598c6b8dee2f9b81d2"
+    },
+    {
+      "path": "sounds/tactile/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/holypanda/press/GENERIC_R1.mp3",
+      "sourceSha256": "cb9aefe55a81c48d6680d2ab8960220c20439e31ba1e32fd570106ed15c7fd40",
+      "sha256": "133a214070de0584c6e1d16f1e75aca0c533a17b8f1f67f04fb3192ba141a5bf"
+    },
+    {
+      "path": "sounds/tactile/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/holypanda/press/GENERIC_R2.mp3",
+      "sourceSha256": "d346d76ef4c32f09be58556ccce843d7a88199214f9ebfdbf8b95226faf7ba3e",
+      "sha256": "700effe5f1362189743ff39bbc2d20afa9fbe697c65c64aa49f1d7316427e6cd"
+    },
+    {
+      "path": "sounds/tactile/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/holypanda/press/GENERIC_R3.mp3",
+      "sourceSha256": "4141524713fc19942166866c093777351f6f122acb9d79c7503981a5b906c7dc",
+      "sha256": "f2c86ef9c4b7ce153ae19200d31b95a833d2fd6e5c1595bfd639c82a4bab16c1"
+    },
+    {
+      "path": "sounds/tactile/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/holypanda/press/GENERIC_R4.mp3",
+      "sourceSha256": "60ac51060cc0f1880016be2dffa05d3e3cf928290df37be998fb081bdf1ea66f",
+      "sha256": "765903cbfd76197d18e476e4fcc4d56ee1ef363182024b7b89deca3da3357e09"
+    },
+    {
+      "path": "sounds/tactile/press/SPACE.wav",
+      "source": "src/assets/audio/holypanda/press/SPACE.mp3",
+      "sourceSha256": "bcba046d707877095ff2fc6d031091348515f9a6f724ee73c029831d105b71a6",
+      "sha256": "5a52184b8817014a3a39aea517a5da4f1838b1319fa9dfa1c2bcd90d74e49ce2"
+    },
+    {
+      "path": "sounds/tactile/press/ENTER.wav",
+      "source": "src/assets/audio/holypanda/press/ENTER.mp3",
+      "sourceSha256": "56d78f9b2b662ddd07255e2e130410536a0e877bdc639fef7e205edfd73558a1",
+      "sha256": "e733dc8df481560bd5770cba095053d8a89cf1da4363190df23f975ed8f9f096"
+    },
+    {
+      "path": "sounds/tactile/press/BACKSPACE.wav",
+      "source": "src/assets/audio/holypanda/press/BACKSPACE.mp3",
+      "sourceSha256": "293a4fb1ab19605348018c2e8fea805ef9454963aa69e2d26a06ed7217636889",
+      "sha256": "8ecaf81d458e9c94b1ba00b9bee554f1306bbc74fefcb9a21de64944a7c9cc47"
+    },
+    {
+      "path": "sounds/tactile/release/GENERIC.wav",
+      "source": "src/assets/audio/holypanda/release/GENERIC.mp3",
+      "sourceSha256": "9b0859c4ccb2adabdd9e9447aa0684f3ba12f59551aaf1a4d867d458d4ca56b1",
+      "sha256": "e8eabdf18eddb7e6c438ef8c98818a6472fcd524ded713327728d87b5c707ca1"
+    },
+    {
+      "path": "sounds/tactile/release/SPACE.wav",
+      "source": "src/assets/audio/holypanda/release/SPACE.mp3",
+      "sourceSha256": "980bfca97b89f2dc114f23cdb440c956a62137430d5e22682e011d16d43f2153",
+      "sha256": "4c5bae057c2c7d2baddaa5e38faef33faccfd4ae22ac9f31847d9e08bb87d852"
+    },
+    {
+      "path": "sounds/tactile/release/ENTER.wav",
+      "source": "src/assets/audio/holypanda/release/ENTER.mp3",
+      "sourceSha256": "be0f86e85d17dce47a607960c37eb54240ff1648b8eb54b6293cb8beb38c17ed",
+      "sha256": "30fe3bb512b1c48fe2e76ff4ee77cf0193eeecfe1c61e736bbbe25bf1159136e"
+    },
+    {
+      "path": "sounds/tactile/release/BACKSPACE.wav",
+      "source": "src/assets/audio/holypanda/release/BACKSPACE.mp3",
+      "sourceSha256": "dd092c78c99322f3bf9c45c2095a91e6a91450889f2a0976fb9858397b360c06",
+      "sha256": "745f52d5d86252b1c6280dae260c39d6fd27cc2cf900d77a37a486b0b6d47f98"
+    },
+    {
+      "path": "sounds/deep/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/blackink/press/GENERIC_R0.mp3",
+      "sourceSha256": "4a50e78bb7502423f1ef8ba7c6fa235f9bf51f59bb3d5581b666074d7d9cc211",
+      "sha256": "70c0bfeb092f2ecd38d35f9d7ef3cb67858b62f97c10f6b47a134ce0bd8752f0"
+    },
+    {
+      "path": "sounds/deep/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/blackink/press/GENERIC_R1.mp3",
+      "sourceSha256": "66a3876ba178f41c8cf41333df8c616ac530138830df5349e8945c462a102ead",
+      "sha256": "53fa643416cff971d8b94939fe6f2629dd70b57657c139102e5c29288559ca7e"
+    },
+    {
+      "path": "sounds/deep/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/blackink/press/GENERIC_R2.mp3",
+      "sourceSha256": "e00b6d20cb56995025632a197124f37f1ef191acd2a562e967712e19505a79be",
+      "sha256": "9ff779734567e37e5cc75a97662f967d3201e65655b027aea655b65f5635b637"
+    },
+    {
+      "path": "sounds/deep/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/blackink/press/GENERIC_R3.mp3",
+      "sourceSha256": "e00b6d20cb56995025632a197124f37f1ef191acd2a562e967712e19505a79be",
+      "sha256": "9ff779734567e37e5cc75a97662f967d3201e65655b027aea655b65f5635b637"
+    },
+    {
+      "path": "sounds/deep/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/blackink/press/GENERIC_R4.mp3",
+      "sourceSha256": "26aebf55daa50e98c254e73b3ea4a824aaa232c33e9187d09aa1441cc1435363",
+      "sha256": "daa5c87afdee7bdb6dea8cf4001c5b5eb69040b88ee0be2a98a59f873df39a90"
+    },
+    {
+      "path": "sounds/deep/press/SPACE.wav",
+      "source": "src/assets/audio/blackink/press/SPACE.mp3",
+      "sourceSha256": "9d8dbd1e65503e67d7dfa384bb3f696624ac641ad589b1f92d6a1ebc1450d3cd",
+      "sha256": "a8e4c573e57c13fa8ddf9495d330f279c7a5a9361621934b61b7b0f0f6ae7ea5"
+    },
+    {
+      "path": "sounds/deep/press/ENTER.wav",
+      "source": "src/assets/audio/blackink/press/ENTER.mp3",
+      "sourceSha256": "deabdc71c306a94e684f166f0a90c20dc61483c3d8b5a87a681890195b076d37",
+      "sha256": "1af4eaf79deb99c19bb9db4e3d869e2aa9ff86ec9ececda50e9cc59dc357a917"
+    },
+    {
+      "path": "sounds/deep/press/BACKSPACE.wav",
+      "source": "src/assets/audio/blackink/press/BACKSPACE.mp3",
+      "sourceSha256": "9e956add9665d10364505517cdfa664af0eac19b748648067092e83e1fbecf6f",
+      "sha256": "a13dbea9dee18a12589a29c0764c43ca01113b384ff348033b322716eab4a228"
+    },
+    {
+      "path": "sounds/deep/release/GENERIC.wav",
+      "source": "src/assets/audio/blackink/release/GENERIC.mp3",
+      "sourceSha256": "cc45a0954eb9f3925f66dc874b38954416b96128d3eacd7e76ee0ee211b8c66a",
+      "sha256": "c6800c61d4a4d94d55c69f885936290438ef13c7d5be024795d95ef212eea106"
+    },
+    {
+      "path": "sounds/deep/release/SPACE.wav",
+      "source": "src/assets/audio/blackink/release/SPACE.mp3",
+      "sourceSha256": "6a2070501972ae9baaee79bf44d7ede6689c648d3649deefde656ca3df16b996",
+      "sha256": "791829984d15955d875c5513dfcae26ab84fda39c4f15cd4b2f67ec38a9e461a"
+    },
+    {
+      "path": "sounds/deep/release/ENTER.wav",
+      "source": "src/assets/audio/blackink/release/ENTER.mp3",
+      "sourceSha256": "d4b3ebbe0fe7d10849ddaab71893328fda345d3d5b4332c53df4e16f92cc8dd4",
+      "sha256": "d14b9a0308effe76fc66ee00bbe82ef244937d00d34fb7dfc03c0ca57024e31f"
+    },
+    {
+      "path": "sounds/deep/release/BACKSPACE.wav",
+      "source": "src/assets/audio/blackink/release/BACKSPACE.mp3",
+      "sourceSha256": "74d8fd0811ac70043a81ee7c6f4a3956450c096556ccc86de29b57e5ef723c59",
+      "sha256": "3bd1f65057953fa0baa94c7448123d2d7d8f30bd231be0b504208ab389450849"
+    },
+    {
+      "path": "sounds/cream/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/cream/press/GENERIC_R0.mp3",
+      "sourceSha256": "8e3256ddb5a1aed42960a68ba632b3badecce0d60ff3ae61a1ac85e45e343451",
+      "sha256": "3dff5f03e1569b51c26c199de22ad99d912749901263c7d52226bd7cbd27b74a"
+    },
+    {
+      "path": "sounds/cream/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/cream/press/GENERIC_R1.mp3",
+      "sourceSha256": "a45a8f73ce8698705205c80f531e87360737084746b95cb0e47c980e0f86a0b9",
+      "sha256": "eb8bb9c66e85cd8f92a5994661508cd6c4e9869fb17c72be8bbc36c33d1ae1f9"
+    },
+    {
+      "path": "sounds/cream/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/cream/press/GENERIC_R2.mp3",
+      "sourceSha256": "9a54ada9209a4ecabd38616421de1a495df04bee3f0ec7b5247e2d8a507ac70f",
+      "sha256": "45b65ada24430c2c4293c2e5a4aad3583e662c246f3465166132911ab42c15cb"
+    },
+    {
+      "path": "sounds/cream/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/cream/press/GENERIC_R3.mp3",
+      "sourceSha256": "b7100272f9a80f7016c10da021e45550f3fcd817c21c172236f6e392881d0c93",
+      "sha256": "25c0bcaa9c89700f42b771c63d76e5f24f29e6b33c15d1aa8e1f002ab245f09f"
+    },
+    {
+      "path": "sounds/cream/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/cream/press/GENERIC_R4.mp3",
+      "sourceSha256": "5472497fae5cd4ca1a70e7861ba990296a708dbd2402a1fab5e1f0f5e8ab92bf",
+      "sha256": "892adf1b3c6a7df07d2709a304191236960f59df483d81afd48354e2ddfc8692"
+    },
+    {
+      "path": "sounds/cream/press/SPACE.wav",
+      "source": "src/assets/audio/cream/press/SPACE.mp3",
+      "sourceSha256": "72f7101819fbd08cef4e2623e41e4979a7923ed15f94467796f92612eda4db7b",
+      "sha256": "aceb9ae828007433a12a8012b84e7862cc7128e2b72595cc66cbda86a56848e3"
+    },
+    {
+      "path": "sounds/cream/press/ENTER.wav",
+      "source": "src/assets/audio/cream/press/ENTER.mp3",
+      "sourceSha256": "78947470c4f3c7577b2df3dacc3d1ec414545b4b7ffe19fd0fe208bf6787aeb1",
+      "sha256": "3c8cdf8934d2be484dc4be434fe16492e67c9752198220a7716e61f921cdc062"
+    },
+    {
+      "path": "sounds/cream/press/BACKSPACE.wav",
+      "source": "src/assets/audio/cream/press/BACKSPACE.mp3",
+      "sourceSha256": "cb9512dd65874137874469ae3efaddf37ab2a0b1c66815217cc263a9ba201305",
+      "sha256": "022ab8291951b1ba13947b9220b06c6304eab0383fd8676747a67ad1d0b0547d"
+    },
+    {
+      "path": "sounds/cream/release/GENERIC.wav",
+      "source": "src/assets/audio/cream/release/GENERIC.mp3",
+      "sourceSha256": "cbf79b16855fc3461ca1ff9a9e9a4134bcc09d093f7d98c5f6fdb3a2e0a94fad",
+      "sha256": "53b733fa2cdf08fc9300d0d42de357d58928902eecd8245821e6ba3c9930e355"
+    },
+    {
+      "path": "sounds/cream/release/SPACE.wav",
+      "source": "src/assets/audio/cream/release/SPACE.mp3",
+      "sourceSha256": "5a680831d4d67f8d36d459c0fd1ce00e1e3e2b2126de8481851f847133a3ed91",
+      "sha256": "684b7a86bf3a4323da19d0765334bbe6f54ae9212db892ee49b5df7337c34ede"
+    },
+    {
+      "path": "sounds/cream/release/ENTER.wav",
+      "source": "src/assets/audio/cream/release/ENTER.mp3",
+      "sourceSha256": "610aa949f67fb72bb86364c11d6a78b5fff75ca8e859dfc2c57b4a3ca728877f",
+      "sha256": "ee794fa5724851ec11db4f8ddb30379637710315337b0c666c5d8da2069addb1"
+    },
+    {
+      "path": "sounds/cream/release/BACKSPACE.wav",
+      "source": "src/assets/audio/cream/release/BACKSPACE.mp3",
+      "sourceSha256": "331c4a71da8fbdb8f7c08362270350fc4fc7dbff5f97b0d2901c5b08c59cd1e7",
+      "sha256": "62a511afa04dccda53713fbac63ef4d552435fc29e3b3abb29cd45789598879c"
+    },
+    {
+      "path": "sounds/topre/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/topre/press/GENERIC_R0.mp3",
+      "sourceSha256": "a61130c11937d615179cdda1dc31497ed64138dae1dc931c331be74a82c62451",
+      "sha256": "ba03e46ee8e0ea0cabd1e02cc05b50998fe7de6be2e6136d9a02b955703cf1bc"
+    },
+    {
+      "path": "sounds/topre/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/topre/press/GENERIC_R1.mp3",
+      "sourceSha256": "7848f347aa76b850095ff03f98e04c325de28d6d30ed24b4451bd4bfcd73ecea",
+      "sha256": "2ed8616dadea7684eaa2ac99c950ec51172b51c093060e1fbc0ffc45d07f45ea"
+    },
+    {
+      "path": "sounds/topre/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/topre/press/GENERIC_R2.mp3",
+      "sourceSha256": "3009e146a2f17e9eb98faf34050cf534bed24be2d2295b69a0cff28e5bc43f77",
+      "sha256": "29e7c6182ffc24e4df91644137f9072560874feee05fe5c8ee62d8dc1407ad44"
+    },
+    {
+      "path": "sounds/topre/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/topre/press/GENERIC_R3.mp3",
+      "sourceSha256": "f5b3b49d4f85c228b4be3fd1cf9c11a7aebee005a127b16d3cbd81dba9bb8003",
+      "sha256": "d54a7ae6de19f2f17a81cac566a529cec3aec368137de26115f860983721cda9"
+    },
+    {
+      "path": "sounds/topre/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/topre/press/GENERIC_R4.mp3",
+      "sourceSha256": "6553b1182524edca8342dcdbc7a92eab9c5791bb9cf516c5494629d672425164",
+      "sha256": "a98e5b71218a184df3410c79453ce670a68decddcc3ab77ff4a1e9912868c00f"
+    },
+    {
+      "path": "sounds/topre/press/SPACE.wav",
+      "source": "src/assets/audio/topre/press/SPACE.mp3",
+      "sourceSha256": "1fd27ffd614b7f18205df601b0daf339d4dd5217663165a99667625a6c0b0311",
+      "sha256": "d8d1b736d944f992e7b00e88ff6d7e08c0cf98fa2851ad58c05ac9013e9c1cb6"
+    },
+    {
+      "path": "sounds/topre/press/ENTER.wav",
+      "source": "src/assets/audio/topre/press/ENTER.mp3",
+      "sourceSha256": "ebc1ae71ea8097cdde7e6e57732a24761cfaf94ed78a66e3da83d2ab1df0054d",
+      "sha256": "95501e22b8e82705c5437723287371eda4d40a6850ae0eea77b0b9b905f18512"
+    },
+    {
+      "path": "sounds/topre/press/BACKSPACE.wav",
+      "source": "src/assets/audio/topre/press/BACKSPACE.mp3",
+      "sourceSha256": "00db5edca14dc41ca89ed22ffc063d2bb30d5a5dfb829b014cc1fdfa88891c82",
+      "sha256": "4d8c51324923b614e27a0746566df2a4e06af288462b19a6d8107f2ce076a874"
+    },
+    {
+      "path": "sounds/topre/release/GENERIC.wav",
+      "source": "src/assets/audio/topre/release/GENERIC.mp3",
+      "sourceSha256": "0e8030c4e3c32bde47ec4873d30e2700611cea71de0ad9c5f0c48e5200b8a3cd",
+      "sha256": "78d690a413caa792facf121c5cf4c0625d6c82f24593aee63ceec1c24fb4b2da"
+    },
+    {
+      "path": "sounds/topre/release/SPACE.wav",
+      "source": "src/assets/audio/topre/release/SPACE.mp3",
+      "sourceSha256": "07f21da1b02cf10b8ffe35f5d14bcc94feb57c9bc2a241ace3f429b443fbbe3a",
+      "sha256": "98d4ea56f427ce1c2ad93bf50691cd00805640073dc1eba1f457f91fdb787781"
+    },
+    {
+      "path": "sounds/topre/release/ENTER.wav",
+      "source": "src/assets/audio/topre/release/ENTER.mp3",
+      "sourceSha256": "17eb8334ed0907eec01e83ca4ab9f9ad7d9fe7bf4d273e95c747d272b6a568d8",
+      "sha256": "3a49ee876a0d0c66993d846582444b771ff163233c54ea938047c83b0662e57b"
+    },
+    {
+      "path": "sounds/topre/release/BACKSPACE.wav",
+      "source": "src/assets/audio/topre/release/BACKSPACE.mp3",
+      "sourceSha256": "a52a3b72613388739bdc46b5ed18960382465dcadded4501a755ab478eb4be91",
+      "sha256": "fd67c9d07f15c876ffdad074984a61d6e6bb61b441d7bb56b4fc47e125bc3154"
+    },
+    {
+      "path": "sounds/buckling/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/buckling/press/GENERIC_R0.mp3",
+      "sourceSha256": "b97d221980d81247f2831d4cc343d78d57652f2fabf38dc857802f1bc2829874",
+      "sha256": "db7a4a5d376bef5bd1aafec537cc8893b6002316437ebf98b83b01bf27585a5c"
+    },
+    {
+      "path": "sounds/buckling/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/buckling/press/GENERIC_R1.mp3",
+      "sourceSha256": "ff28ea62d1868f56781efc1eb9dd4cdc3198bdbb629875e18b5b7635d82d20d7",
+      "sha256": "60f8bd2d45b150c0cd921e5d60b133e5c4404b8a4564252fa6bb7284adfd093e"
+    },
+    {
+      "path": "sounds/buckling/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/buckling/press/GENERIC_R2.mp3",
+      "sourceSha256": "c3cb73b029aee81bc661227de4fabf7e245e4dbddd76ec3657c6e30c257b2212",
+      "sha256": "78954d503b4b111a6c202bfba9987171f6aa758a35572b64f90cd11c8506cb9d"
+    },
+    {
+      "path": "sounds/buckling/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/buckling/press/GENERIC_R3.mp3",
+      "sourceSha256": "144b197ea8bb2571ea33edb1b212f6c51555603de4bcbee1be756d07b66fd8fa",
+      "sha256": "76cf92441380eece8d903639540da9fc166a545106dc145fcf711ae6cb4e7562"
+    },
+    {
+      "path": "sounds/buckling/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/buckling/press/GENERIC_R4.mp3",
+      "sourceSha256": "ea1b98b076e812654ca57de75fa45ce75d7aa4564c3ce10cf57050495978fde4",
+      "sha256": "5118b4f6afa7cfebc526cd0d23e5e0f2d6594b8607209eb9ad144fa102924dad"
+    },
+    {
+      "path": "sounds/buckling/press/SPACE.wav",
+      "source": "src/assets/audio/buckling/press/SPACE.mp3",
+      "sourceSha256": "ed0ffe61be4c95bc2402e4b861d3ee00bfbae878a76d1ab114d8cf7dd712f827",
+      "sha256": "6748b180b6bed8b2430c67e3a8aed21fa70a6cc8e4f96be5f595183a89af9c70"
+    },
+    {
+      "path": "sounds/buckling/press/ENTER.wav",
+      "source": "src/assets/audio/buckling/press/ENTER.mp3",
+      "sourceSha256": "a37cb75240d81c9d5e28870da3bd450f6fff9ae131f9f9f89fd63ef50c056b98",
+      "sha256": "08a4f198698e06f978416d63b6d3faf0d92f423980eecdd4cfa75ce5f64d7b31"
+    },
+    {
+      "path": "sounds/buckling/press/BACKSPACE.wav",
+      "source": "src/assets/audio/buckling/press/BACKSPACE.mp3",
+      "sourceSha256": "466e5550d7493b48480e9852b2ba282c962294512a0df359d5f4d92c2abea3ae",
+      "sha256": "d631ed675d10edb6794e5b55484687417fe15ecc8865818821f0827973e78bf7"
+    },
+    {
+      "path": "sounds/buckling/release/GENERIC.wav",
+      "source": "src/assets/audio/buckling/release/GENERIC.mp3",
+      "sourceSha256": "87dcaa7624962a6fc43004772544420e7da243bdf4766d541e779557a9a08f38",
+      "sha256": "51a832e803fc71dcfd8867445d0324b3d55f02a152e10506e5d43666a398ddb7"
+    },
+    {
+      "path": "sounds/buckling/release/SPACE.wav",
+      "source": "src/assets/audio/buckling/release/SPACE.mp3",
+      "sourceSha256": "db003861bf8389e4db5f2aed43cef66fb2f8d4083e549d9a3d6e0cde48ebe8bc",
+      "sha256": "6122544032f017f029a26d1a9887f687c65acbd6a5ffeda632fec9104bdb4fc9"
+    },
+    {
+      "path": "sounds/buckling/release/ENTER.wav",
+      "source": "src/assets/audio/buckling/release/ENTER.mp3",
+      "sourceSha256": "c2f5cde84b881c400052fc2048c0b0afa4c3ed1fc9dc0887793d6af37cf6e0e8",
+      "sha256": "0c9e6465228b7e1710a7ff7f1024c6de24a6f87ee9970de8fbb1375c42a443e6"
+    },
+    {
+      "path": "sounds/buckling/release/BACKSPACE.wav",
+      "source": "src/assets/audio/buckling/release/BACKSPACE.mp3",
+      "sourceSha256": "e17a16ff051c7f725fff488d91013dc45683125926db91ed55e63a4a87902157",
+      "sha256": "ffee0eecf90ae2d914f5d1e0beef9e9757397ed9b87e73bb2df5b6a9129fec87"
+    },
+    {
+      "path": "sounds/alpaca/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/alpaca/press/GENERIC_R0.mp3",
+      "sourceSha256": "a9c99a85e884c567c5480ec1fbb74ec4b3874766f36a994ef327a7f046066e17",
+      "sha256": "620ed04da879997e78cc2cd2b1bc1ddc796c0fce4f10c6d3941a0aca6a3ffd99"
+    },
+    {
+      "path": "sounds/alpaca/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/alpaca/press/GENERIC_R1.mp3",
+      "sourceSha256": "4d6ea7c764cd652e2841795630027a6e862fd6a23749f0a48192e8f61c02afe9",
+      "sha256": "6a78b229ee6fae50e355a152c394efc9884f82f68a3a063b856d5c92d4ec4e13"
+    },
+    {
+      "path": "sounds/alpaca/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/alpaca/press/GENERIC_R2.mp3",
+      "sourceSha256": "ee2d4f2c47c256f11aabbf3284e1ba7f1d70e12ec211b1c7a7c48d58584fbacc",
+      "sha256": "2127ec1bb5dd03a1c36e3737bd528911d43bc936c8b799164f66df8157a9f9de"
+    },
+    {
+      "path": "sounds/alpaca/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/alpaca/press/GENERIC_R3.mp3",
+      "sourceSha256": "57e29520a382bb45a37f76ba38adb7cfd006b760c98c8d7dba2380efa75777d7",
+      "sha256": "663c90a8a479a43fbaf560f3083fe6f43f6b230eb910cee03fe217a1dd005aae"
+    },
+    {
+      "path": "sounds/alpaca/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/alpaca/press/GENERIC_R4.mp3",
+      "sourceSha256": "21f13df227df7360dceb168d8b571e3af6cfa310c56a388c068a1b9c0e959775",
+      "sha256": "e0ca992ef16e85f0efda6ed57d1a38970e9c3f1a37b37fbb664ee2f302968ace"
+    },
+    {
+      "path": "sounds/alpaca/press/SPACE.wav",
+      "source": "src/assets/audio/alpaca/press/SPACE.mp3",
+      "sourceSha256": "48e48452cad30f7aeaecebe19a7314e77d7cb28fd471b6c30cf81a899542ea7f",
+      "sha256": "e610ed7eca2899ad8a89e98c8035dd4f6cb2e00434d3cca62319ba621d8407d2"
+    },
+    {
+      "path": "sounds/alpaca/press/ENTER.wav",
+      "source": "src/assets/audio/alpaca/press/ENTER.mp3",
+      "sourceSha256": "c0dea75600a9fe288bada040ccfcfd60c9ae0e1563c73e59163f073eef68cf75",
+      "sha256": "4d70aa0cd4ec9d7c88990e8ef810b870c4760c8d243064eadf7adbd7ac7aaef9"
+    },
+    {
+      "path": "sounds/alpaca/press/BACKSPACE.wav",
+      "source": "src/assets/audio/alpaca/press/BACKSPACE.mp3",
+      "sourceSha256": "bcbe69320a16639ebbf487615af4844d98c1431f4ed48e3115aae91931244a94",
+      "sha256": "f7322885bcb2f23db53010a1fd295d2778e07917cd3d4e389ab515f52817b17a"
+    },
+    {
+      "path": "sounds/alpaca/release/GENERIC.wav",
+      "source": "src/assets/audio/alpaca/release/GENERIC.mp3",
+      "sourceSha256": "2585ceae9f0aac668bc67c6c3c5ec11e64cf3f8cd6dc6486d8de31bde6751eb6",
+      "sha256": "b3d60b57f536333160cace632f1c5b32296354aeb0afb3a52cada598499a133d"
+    },
+    {
+      "path": "sounds/alpaca/release/SPACE.wav",
+      "source": "src/assets/audio/alpaca/release/SPACE.mp3",
+      "sourceSha256": "79a95ffc290b935b00e441bebd81d4a05a863a244bca643254144d919b97aedd",
+      "sha256": "9de7b4d6fc5a45f62ffef04a3d2a88dff9b5ad10f1492c1eeebdace9d3ca062c"
+    },
+    {
+      "path": "sounds/alpaca/release/ENTER.wav",
+      "source": "src/assets/audio/alpaca/release/ENTER.mp3",
+      "sourceSha256": "f18e83f468aaba6daa88ae418e4ad60bf3b0b4be2f56d30901278acf417a3851",
+      "sha256": "fe6266fe7c3f3478afac15ec1302e1ac81acdf70620e8ff9bda750fcb0272192"
+    },
+    {
+      "path": "sounds/alpaca/release/BACKSPACE.wav",
+      "source": "src/assets/audio/alpaca/release/BACKSPACE.mp3",
+      "sourceSha256": "d06aa6a2dd02a2621a74e14cd23235c142fa31c2ed81ecaac3f09d7084447d44",
+      "sha256": "1e60053b083699f586741d580c17e86017488e1469715a25b55f217661ef4f90"
+    },
+    {
+      "path": "sounds/bluealps/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/bluealps/press/GENERIC_R0.mp3",
+      "sourceSha256": "89e002b10aae3a77aac88598e820cf166e9b6dd412a54055d24de49cedcbfb17",
+      "sha256": "e6a38aa050f570d2524adbef2280eb4c8683aa46c6d620ea70b8cb4843a959af"
+    },
+    {
+      "path": "sounds/bluealps/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/bluealps/press/GENERIC_R1.mp3",
+      "sourceSha256": "45664b5e43be09c31f321738735b13a9e3b7c4f2d08e47a41b8ee81c136a39b2",
+      "sha256": "36db2bc3313a02d5d60bc8952ae21475186556fa52f4b7996849cdfcd94a6133"
+    },
+    {
+      "path": "sounds/bluealps/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/bluealps/press/GENERIC_R2.mp3",
+      "sourceSha256": "0669b6b0fce41ec679ad52c412dc603f2f03c8e8178c979ab694db1dd093daf9",
+      "sha256": "7a5d48f45b50e0817a1495e63cf267b784a96fc22bbfbf46f6411948e04a33ee"
+    },
+    {
+      "path": "sounds/bluealps/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/bluealps/press/GENERIC_R3.mp3",
+      "sourceSha256": "c799c08596894a1b6aa7887147576a177a87296ada4928c0b7593682e0a4d448",
+      "sha256": "cff6bf251161f479cda5b11b577f4273690465bb6870ad434b8df612dbc4f9c3"
+    },
+    {
+      "path": "sounds/bluealps/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/bluealps/press/GENERIC_R4.mp3",
+      "sourceSha256": "04f02f87d6e9b53a2001832668fb1b985eb9a6573475e8c4608f5a51b4930eb0",
+      "sha256": "382ef62d8b4f247a020f5c77c501e40a289f8784757de24259e4a4b9fd7d0bd2"
+    },
+    {
+      "path": "sounds/bluealps/press/SPACE.wav",
+      "source": "src/assets/audio/bluealps/press/SPACE.mp3",
+      "sourceSha256": "71ade35f9efda36fd9364e505d842955e49943c1e3bd806d2458ce7eb1b8dfe4",
+      "sha256": "370267b473dada4747a235329240d253fa9ed06dcbf19dd64ec68ac30927a1aa"
+    },
+    {
+      "path": "sounds/bluealps/press/ENTER.wav",
+      "source": "src/assets/audio/bluealps/press/ENTER.mp3",
+      "sourceSha256": "b308519bc66c53b09c118ea7325cf4dafd1232f8a66d0d8395d7bf077f4217e6",
+      "sha256": "e03c4b9ca6c2ee43754d776348addeec47ebd65fc3dce8a47e470f82e0f7f4c0"
+    },
+    {
+      "path": "sounds/bluealps/press/BACKSPACE.wav",
+      "source": "src/assets/audio/bluealps/press/BACKSPACE.mp3",
+      "sourceSha256": "3b05076b2a4d9b1b6403b8bc1a8081593c07a68d16ea0fbf5f46fd1bb07d7ca9",
+      "sha256": "6db05f175a2ec723aa8479473d95568ccb25a16c4e994084be9eeb1cf8721c3e"
+    },
+    {
+      "path": "sounds/bluealps/release/GENERIC.wav",
+      "source": "src/assets/audio/bluealps/release/GENERIC.mp3",
+      "sourceSha256": "a0c45cad739e1db02e2dbe9ace2207da233f8860d5af6059c3c92b74231ff83a",
+      "sha256": "82733ebdbded81598ca2824690265fe34fac24e218e948088ea0f567941e6baa"
+    },
+    {
+      "path": "sounds/bluealps/release/SPACE.wav",
+      "source": "src/assets/audio/bluealps/release/SPACE.mp3",
+      "sourceSha256": "1af77aedf4d2b4a2b71501dc0db6a08bb9482e5383c00f7a6ffd79987d213c12",
+      "sha256": "6d9eb83e6e5b750fbd577a0576eb2c816de13f5d0509321a0227be43c6b1fed3"
+    },
+    {
+      "path": "sounds/bluealps/release/ENTER.wav",
+      "source": "src/assets/audio/bluealps/release/ENTER.mp3",
+      "sourceSha256": "7c39eb92bca0242c19b76fcada685887d0665e0805b33bcae467834ddce2c83a",
+      "sha256": "714ef8f06507d0a917526a74c38c3100b8e562813d183cd4561f1666f6c5c911"
+    },
+    {
+      "path": "sounds/bluealps/release/BACKSPACE.wav",
+      "source": "src/assets/audio/bluealps/release/BACKSPACE.mp3",
+      "sourceSha256": "5766598d9b2c8fbde22fc830657b8c890b6a5a21bd0b2b129ded9052e8e6506c",
+      "sha256": "9b0d7f28f9bf5c0c8e71c190be5eff88920f2bef89a2ba404fbd670cf9536ccf"
+    },
+    {
+      "path": "sounds/redink/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/redink/press/GENERIC_R0.mp3",
+      "sourceSha256": "18b28ca6cb7325fa1aa657ae6dcc385dbec1da6cd43049b5010320fed8e98850",
+      "sha256": "a929c2ac8a6ad22895be6139373eb878bd07e79f532528ebdd0eb16cbb9944c8"
+    },
+    {
+      "path": "sounds/redink/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/redink/press/GENERIC_R1.mp3",
+      "sourceSha256": "1628e42cd7d2058b4b8f6f673c775703367f994441c6d9848be8770432bc3c2a",
+      "sha256": "3fa3d0e8213169d046e71ce7b908c50d8c0281ed280f7f3f2ba37f231c2b6bd9"
+    },
+    {
+      "path": "sounds/redink/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/redink/press/GENERIC_R2.mp3",
+      "sourceSha256": "058b2dca1f44764b490ca3616f24c2494d95f6a0268224616c5fd913bcc773bf",
+      "sha256": "a27f7b4b69b5347ad5d6e4b00634cf01a40f1bb5372df2f31fc5975f70e62e02"
+    },
+    {
+      "path": "sounds/redink/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/redink/press/GENERIC_R3.mp3",
+      "sourceSha256": "b717b3a1357ca60ada345bd9d5f3db4805fca8b909c5ae93c27c3c4a56350cd8",
+      "sha256": "7644d7f91bd32e4b0847021f802015a07f4e5625d7e9531dda3c34ce5d4140dc"
+    },
+    {
+      "path": "sounds/redink/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/redink/press/GENERIC_R4.mp3",
+      "sourceSha256": "80884fb1aa62d0c4176a41a0d85575b94dffb2bfc24448d84fdf222b26089179",
+      "sha256": "55f5d563eba0b0cb1c0242b80d712ebd266f92fa1f4f25c3eb5c9ca8c054ca31"
+    },
+    {
+      "path": "sounds/redink/press/SPACE.wav",
+      "source": "src/assets/audio/redink/press/SPACE.mp3",
+      "sourceSha256": "b9aa24d955e1f6ffc111879aa16dcd0d68d2e3afb5624a9d2541e145cb1220f6",
+      "sha256": "1ac8d968cf3e4d8d1cf914567ab87f34b984d284854d5379e7b8dc2c88c47e17"
+    },
+    {
+      "path": "sounds/redink/press/ENTER.wav",
+      "source": "src/assets/audio/redink/press/ENTER.mp3",
+      "sourceSha256": "1d696fee93c33e96892cd6f5f3a68e0858c33053830286196d4284173a76d19e",
+      "sha256": "83375828fdf0ebafeefb8b4d3c89c46fa41f4e4dc576344ee7a5c58cedca8238"
+    },
+    {
+      "path": "sounds/redink/press/BACKSPACE.wav",
+      "source": "src/assets/audio/redink/press/BACKSPACE.mp3",
+      "sourceSha256": "282c675e8d86efce6adc018cf57980d0dc63c580c5b219e8a98e89fb320d768b",
+      "sha256": "ebed0fb40be7ade44a841343193dec7580e9e87d1113756d15b3e91c140a789c"
+    },
+    {
+      "path": "sounds/redink/release/GENERIC.wav",
+      "source": "src/assets/audio/redink/release/GENERIC.mp3",
+      "sourceSha256": "4d6b61a1530bb220c298c7257855ab9892146e515cfce8cf7e03cb3bb1fcc4e5",
+      "sha256": "8d9dc6238e0098b984fcd479d156833b96122525dcb3f715ff61f53ba0f9e212"
+    },
+    {
+      "path": "sounds/redink/release/SPACE.wav",
+      "source": "src/assets/audio/redink/release/SPACE.mp3",
+      "sourceSha256": "d2f0e6f959854fd8328e984ed950d0c0ca5b23738cdece35e617e0cde2c505e9",
+      "sha256": "8b961b8e1b2c4320a701c593befad8e47d1f4a136cbb43411723dd6f701e7437"
+    },
+    {
+      "path": "sounds/redink/release/ENTER.wav",
+      "source": "src/assets/audio/redink/release/ENTER.mp3",
+      "sourceSha256": "5bd81905d20614e2ec1772db01b8bd3b3c0c705a583fb1a2a8d1e98b1a83605e",
+      "sha256": "5212f79ebeac80343b42c475f61c2e037ecc98460d1503b4c4d6f3df110e1341"
+    },
+    {
+      "path": "sounds/redink/release/BACKSPACE.wav",
+      "source": "src/assets/audio/redink/release/BACKSPACE.mp3",
+      "sourceSha256": "6ceeb3c576297439fe9c989ee153787921b3b32102e6353ff76416377970d12d",
+      "sha256": "00825901f3fb4bd60e893f4a39df1802249ad513a3e7dad3e992e42a1a7b2ace"
+    },
+    {
+      "path": "sounds/mxblack/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/mxblack/press/GENERIC_R0.mp3",
+      "sourceSha256": "710bfacdfb8012c1a6012e6872e8d0688c7413dbc697724b1b77976bcf964948",
+      "sha256": "c3ec025c21543c5203c112d13b3cad7293ba486afd08c9cf11c2f7b0c340285c"
+    },
+    {
+      "path": "sounds/mxblack/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/mxblack/press/GENERIC_R1.mp3",
+      "sourceSha256": "51195ef4d181184b3a6dd36d4b74f1f6f678d233af95467ae3ecd5f6927b5b32",
+      "sha256": "8c19a0fba3246717d107963136ed4449782087835394b3f55960d8280faf4aa5"
+    },
+    {
+      "path": "sounds/mxblack/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/mxblack/press/GENERIC_R2.mp3",
+      "sourceSha256": "a908202ed34f3f6bf5ee5bd4cd66a8b52dc75af0eb6108698f7bbb69c07dc4a0",
+      "sha256": "85ccf1f3429e5575b1b33ad378c34c5f352f6740e08d1a4f1695a193112a58bf"
+    },
+    {
+      "path": "sounds/mxblack/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/mxblack/press/GENERIC_R3.mp3",
+      "sourceSha256": "e1af27d6895073a4ff6fda58ea952770a57ec7eaf59ab1b9aef417d90502c73f",
+      "sha256": "ff2c86e5131ca204b398979f23ba43646758f50b2ab7b31b20be8dfcd52a83d7"
+    },
+    {
+      "path": "sounds/mxblack/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/mxblack/press/GENERIC_R4.mp3",
+      "sourceSha256": "ad4ed6ae1a655d5b21e591f8b99a8d58eaf09e0864040e2892568fce1eb18fe0",
+      "sha256": "fd90fdc7cf50ea6fd9b249ad84b1d18bf9112a1994ccdc66d103fe0d04c6001d"
+    },
+    {
+      "path": "sounds/mxblack/press/SPACE.wav",
+      "source": "src/assets/audio/mxblack/press/SPACE.mp3",
+      "sourceSha256": "f3207500a27cb457105ec259d9dc495b24f88f233191e806c3074303f288d27f",
+      "sha256": "f4be04d850b43929ba0697608b6ed3674ef52ceaae09fa4612ab7372bb791e1b"
+    },
+    {
+      "path": "sounds/mxblack/press/ENTER.wav",
+      "source": "src/assets/audio/mxblack/press/ENTER.mp3",
+      "sourceSha256": "166096b6cd8522dc72c3664a6ac54067b70ad561f8f52a2644623b4283ecdc8b",
+      "sha256": "0d215a1a197a5705a1aef8258d3c50b393ee01657589b03a543f9be4e2cae8ce"
+    },
+    {
+      "path": "sounds/mxblack/press/BACKSPACE.wav",
+      "source": "src/assets/audio/mxblack/press/BACKSPACE.mp3",
+      "sourceSha256": "c12a43f97c8fcd4ff1c5020ed0d3afb2a1f518c1d8e346f097ad3f0ea6f80c1b",
+      "sha256": "637a069f81a8e530f01d8811d5d438c05245fe7c5fdffb10c680cbef7d91151f"
+    },
+    {
+      "path": "sounds/mxblack/release/GENERIC.wav",
+      "source": "src/assets/audio/mxblack/release/GENERIC.mp3",
+      "sourceSha256": "a8e869c652f5410669d3e52070d36941177cac84e8289121d5cc91fe20857fd3",
+      "sha256": "c5b379230580513d4a4a45677b7de1310fba97f72ae6964ba83bb545f23ecbdf"
+    },
+    {
+      "path": "sounds/mxblack/release/SPACE.wav",
+      "source": "src/assets/audio/mxblack/release/SPACE.mp3",
+      "sourceSha256": "f785078c5bad8080a4649ae1dc632b97e48b180fa32eb040788a4aec702fbe5b",
+      "sha256": "60da32627e3f3d622c52fb2bfbd3d44745ead0389874c0f8e65231788f23d0c2"
+    },
+    {
+      "path": "sounds/mxblack/release/ENTER.wav",
+      "source": "src/assets/audio/mxblack/release/ENTER.mp3",
+      "sourceSha256": "d3143442530392eeb391714ce892656472d797c0528beb4d6d8e5609fe904428",
+      "sha256": "6fe78a38b83e188d9c118b6203dab64cf6a80b05fd22ea46f34236c253c1a86d"
+    },
+    {
+      "path": "sounds/mxblack/release/BACKSPACE.wav",
+      "source": "src/assets/audio/mxblack/release/BACKSPACE.mp3",
+      "sourceSha256": "51789d22ed2091cc9b85c6fea37b56b49f8c9f6663948cdd6a92f822e6bd931e",
+      "sha256": "6f9033c686e1788a1b87bab392a25c3b1696e9e1bfc6739a1e3979f4bc37280c"
+    },
+    {
+      "path": "sounds/mxbrown/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/mxbrown/press/GENERIC_R0.mp3",
+      "sourceSha256": "3ac7a03472bb63ae34f077b7f50d85adf5f1d4f93565c6c6608b23be7eca10ca",
+      "sha256": "b56e78e75e980f101776e93fa5b080dcde3f5ba5bddfbc8296b9e07c156529e2"
+    },
+    {
+      "path": "sounds/mxbrown/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/mxbrown/press/GENERIC_R1.mp3",
+      "sourceSha256": "9fb249de0ef96cb08602f47b53161338bc90a9d094a9c9b2ca33c513d5ca10a8",
+      "sha256": "61540ca196590a82dde93eac1a411c964cf48dcac986c3c6f1e4e625ebf75f10"
+    },
+    {
+      "path": "sounds/mxbrown/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/mxbrown/press/GENERIC_R2.mp3",
+      "sourceSha256": "227363367cf62d93b73994cde9124956aecd8bf44c63167909c1079ceae37688",
+      "sha256": "248f9ed22732fd24a08f92ad3d13d7063356b8130130c04e0dc5a4e175ae4949"
+    },
+    {
+      "path": "sounds/mxbrown/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/mxbrown/press/GENERIC_R3.mp3",
+      "sourceSha256": "4eebb28d97138a226223532321f0351f993f1d21d804bd0f26af1d7e7f8309ec",
+      "sha256": "6d6916b04c5491e1daac9d051872cfb768e392f4c983f6b5cd5721219b79c61e"
+    },
+    {
+      "path": "sounds/mxbrown/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/mxbrown/press/GENERIC_R4.mp3",
+      "sourceSha256": "e4f7f0413ceff5892b130808efee2d50734a72f3babdcb2e238761a749fa99c6",
+      "sha256": "d009819dd44d3255b83e77548fb94a03bd449a1ad684b0e69f4bd721982402e1"
+    },
+    {
+      "path": "sounds/mxbrown/press/SPACE.wav",
+      "source": "src/assets/audio/mxbrown/press/SPACE.mp3",
+      "sourceSha256": "c29e11248a5cbfb845628174803ea240701a63d17770ea006defad2d48263017",
+      "sha256": "ed2e44e4e6ae51655b1bf3659e7c402c37845875ba7cda0e008cfaa528650456"
+    },
+    {
+      "path": "sounds/mxbrown/press/ENTER.wav",
+      "source": "src/assets/audio/mxbrown/press/ENTER.mp3",
+      "sourceSha256": "870ac91262bf77ae898dad217bf033941634b8b162a2fa4a190416abd7aabfb7",
+      "sha256": "818467d7106820f48d2adf5c1630ac918fcf59ca0569c604e24179f408a91b0a"
+    },
+    {
+      "path": "sounds/mxbrown/press/BACKSPACE.wav",
+      "source": "src/assets/audio/mxbrown/press/BACKSPACE.mp3",
+      "sourceSha256": "8607e53ec586692caee08e61d6fa241fce7c7ef9dac219de92b632b90678a972",
+      "sha256": "e33d76f20fd6eca03b8afe861d407cf350105e21c3f7d2f4e07acec88c89d9a9"
+    },
+    {
+      "path": "sounds/mxbrown/release/GENERIC.wav",
+      "source": "src/assets/audio/mxbrown/release/GENERIC.mp3",
+      "sourceSha256": "5aaedc220e66eeda90adf64e519aa11d4ba0e3df9d8579ffb05af47dc0adbaf8",
+      "sha256": "54d92385bf65bc14c6cfb6e563a38f4b251ae8b60b7856d688123493fa50f992"
+    },
+    {
+      "path": "sounds/mxbrown/release/SPACE.wav",
+      "source": "src/assets/audio/mxbrown/release/SPACE.mp3",
+      "sourceSha256": "eaf160ffea29918f08cc267033accdcfa6fe99992149dcf3de6f599ba66c63f7",
+      "sha256": "eb83cd5ccbc641d4c97c73acf88f085e37e588e219bbb9a6a0fae78be47af3f9"
+    },
+    {
+      "path": "sounds/mxbrown/release/ENTER.wav",
+      "source": "src/assets/audio/mxbrown/release/ENTER.mp3",
+      "sourceSha256": "c3e4a000ef5540f485d760a5c4c06adf8d38d9814989302b8d5b42eab472dc4b",
+      "sha256": "cabbce80912859c918185a7b24e56300de59ee73bf89373ecab4593425c93577"
+    },
+    {
+      "path": "sounds/mxbrown/release/BACKSPACE.wav",
+      "source": "src/assets/audio/mxbrown/release/BACKSPACE.mp3",
+      "sourceSha256": "6a1cda06206811bd4ec3e17d49dfbb4f5128068d0994e7e6c001e2e13c90a4ae",
+      "sha256": "9a299a1a5435a3630dc70cc72eb311d3e5dd89504527c28a7548de51c609a109"
+    },
+    {
+      "path": "sounds/turquoise/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/turquoise/press/GENERIC_R0.mp3",
+      "sourceSha256": "4f08f0862685d5b3f536daefcfa98c9cccae14df4831274cdc415aa8876df330",
+      "sha256": "5bffb87e43ca371d14854b7ba29b3f3b9fdb007fd312f8ae437217989aceb71b"
+    },
+    {
+      "path": "sounds/turquoise/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/turquoise/press/GENERIC_R1.mp3",
+      "sourceSha256": "5e4d3bdd956760fd6831519549302db42aacf5b7abf162a6271b3032898276b3",
+      "sha256": "7f3f17acdb9a0ba7eb64511fb423779d3b4616a698a7bceed3222375211f58b7"
+    },
+    {
+      "path": "sounds/turquoise/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/turquoise/press/GENERIC_R2.mp3",
+      "sourceSha256": "06ab4c0ffc7f37ed08a4d1abd5ad583b997a81427d52a0099e3f41cc5b7d6509",
+      "sha256": "ff34adbcd9b9ba3e931f151686784c36a64dcc7a51ccffdac93a621d63999f6f"
+    },
+    {
+      "path": "sounds/turquoise/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/turquoise/press/GENERIC_R3.mp3",
+      "sourceSha256": "b310eaff87450c28415459075c60dd1f817d84d38bf1e5602311edc072f8ba09",
+      "sha256": "02485660b96b7338288c58df9d9a76715d3198a3ff3feac04f47a981c3990d28"
+    },
+    {
+      "path": "sounds/turquoise/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/turquoise/press/GENERIC_R4.mp3",
+      "sourceSha256": "a745cc55cc453c74f0f372ccce82dd9d2823ce96ff31d36a4bed13147858ccd4",
+      "sha256": "7df6d865353e7c46073f65ee8a0ca7d7b0c90cd1faea5c0807ca81fa16e49f50"
+    },
+    {
+      "path": "sounds/turquoise/press/SPACE.wav",
+      "source": "src/assets/audio/turquoise/press/SPACE.mp3",
+      "sourceSha256": "cc122ddcfb66fb1af5b2f6e42c1ac8a98d2a21b202ad270435df797ef9e16ef3",
+      "sha256": "3505c00ea922af59d114b4ca8d6dd7c3743b839e18851f330c26660acbfe6ee5"
+    },
+    {
+      "path": "sounds/turquoise/press/ENTER.wav",
+      "source": "src/assets/audio/turquoise/press/ENTER.mp3",
+      "sourceSha256": "de635098bee3f1145491dbd667412a276b320e8183bf28b5626aab2fb50fd985",
+      "sha256": "b2efd1be45bcc89f1291df0f2dfab98072badf014ee415ade7c7a7510af5d51c"
+    },
+    {
+      "path": "sounds/turquoise/press/BACKSPACE.wav",
+      "source": "src/assets/audio/turquoise/press/BACKSPACE.mp3",
+      "sourceSha256": "c1c81bc9abf87914467220d556d985c3b740d86ff1e865d1f26bdd29d19e2f87",
+      "sha256": "a787a78241c6fd623c6306aa8aea5c4b4f4977d05ac017760bdbecf069bcc362"
+    },
+    {
+      "path": "sounds/turquoise/release/GENERIC.wav",
+      "source": "src/assets/audio/turquoise/release/GENERIC.mp3",
+      "sourceSha256": "086fbb780ab02f2dd214d8718b9a2420097be58af3a47ac5aa592873bf075817",
+      "sha256": "27f807ae8b9f764fe760ed4c0adca479ab0798ec6596021e00be489118b9401e"
+    },
+    {
+      "path": "sounds/turquoise/release/SPACE.wav",
+      "source": "src/assets/audio/turquoise/release/SPACE.mp3",
+      "sourceSha256": "f08384868eadc73475bb3dc7a5cf6175f8a249d3dfbed9b5f3672319f5492833",
+      "sha256": "9d16d6570d9511bf8a256cd79c60013fe63a6117c65a67fe4b50a1c760c9b750"
+    },
+    {
+      "path": "sounds/turquoise/release/ENTER.wav",
+      "source": "src/assets/audio/turquoise/release/ENTER.mp3",
+      "sourceSha256": "7a916fca4c1a27dd8a616f74eaabc97640c0f580bbf4b99b07200ff109f8142b",
+      "sha256": "3d4ca4795d8c8212cb5b077a6daf05a4d53a8eb707c4ff483911dde24af6e022"
+    },
+    {
+      "path": "sounds/turquoise/release/BACKSPACE.wav",
+      "source": "src/assets/audio/turquoise/release/BACKSPACE.mp3",
+      "sourceSha256": "2415a4c37fab40e12bcc715bac69313299dd30fc731021513a9c599c9cd827ab",
+      "sha256": "d8ece8a66a31344883ee0223189248b70a98ac55158984c26cdb9f8670b80d5c"
+    },
+    {
+      "path": "sounds/mxblue/press/GENERIC_R0.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R0.mp3",
+      "sourceSha256": "329a2cb041186579180cfd6c367b4680e82677689788210a96461ee43dc47115",
+      "sha256": "a12dfb1d70d3d8f3f23a075d1e70e8dd3d30d29243e5179a041c067251f63a32"
+    },
+    {
+      "path": "sounds/mxblue/press/GENERIC_R1.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R1.mp3",
+      "sourceSha256": "01baccca3a0b9a913063241c0eaade18d8fd6263d507fbfc4fdfa3a5a526389a",
+      "sha256": "f39f716daa3c2b753c221584c21cc7f9bcef9ece7cebcd6ee0b8b0da13926d73"
+    },
+    {
+      "path": "sounds/mxblue/press/GENERIC_R2.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R2.mp3",
+      "sourceSha256": "9460f5ccd67aa5c01a125c26533fdbbcf1ce064bb049534bd7e306695fa845b4",
+      "sha256": "b866709cb76842e5fc40c3f6508f5d7e7760cdb0bbb464fc99910c0c374b6e27"
+    },
+    {
+      "path": "sounds/mxblue/press/GENERIC_R3.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R3.mp3",
+      "sourceSha256": "4193733efad92e044c6234811219c63075a7c547b6219fdc1f9c915965ba8269",
+      "sha256": "040fcf918561788196dabad34a4926edae6cad63d881c65196f86e53de631d46"
+    },
+    {
+      "path": "sounds/mxblue/press/GENERIC_R4.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R4.mp3",
+      "sourceSha256": "7a98c842c9f2eb650e4d8878cb9ba08428450b190c257d61d5a7dcfaa052d1b3",
+      "sha256": "a7207aecbe5b63293b7847948cbf2aa4b3022f2325fc0f17cbda1e182aa96bb3"
+    },
+    {
+      "path": "sounds/mxblue/press/SPACE.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R0.mp3",
+      "sourceSha256": "329a2cb041186579180cfd6c367b4680e82677689788210a96461ee43dc47115",
+      "sha256": "a12dfb1d70d3d8f3f23a075d1e70e8dd3d30d29243e5179a041c067251f63a32"
+    },
+    {
+      "path": "sounds/mxblue/press/ENTER.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R0.mp3",
+      "sourceSha256": "329a2cb041186579180cfd6c367b4680e82677689788210a96461ee43dc47115",
+      "sha256": "a12dfb1d70d3d8f3f23a075d1e70e8dd3d30d29243e5179a041c067251f63a32"
+    },
+    {
+      "path": "sounds/mxblue/press/BACKSPACE.wav",
+      "source": "src/assets/audio/mxblue/press/GENERIC_R0.mp3",
+      "sourceSha256": "329a2cb041186579180cfd6c367b4680e82677689788210a96461ee43dc47115",
+      "sha256": "a12dfb1d70d3d8f3f23a075d1e70e8dd3d30d29243e5179a041c067251f63a32"
+    },
+    {
+      "path": "sounds/mxblue/release/GENERIC.wav",
+      "source": "src/assets/audio/mxblue/release/GENERIC.mp3",
+      "sourceSha256": "243e8300cbe131678b8b4d1fd44e8aaa884636c6799af67b379408a96a9e5697",
+      "sha256": "f5ec8e1873b4697bfa91f7a641f2d4697cb8151aed142be256c058ee25a506ca"
+    },
+    {
+      "path": "sounds/mxblue/release/SPACE.wav",
+      "source": "src/assets/audio/mxblue/release/GENERIC.mp3",
+      "sourceSha256": "243e8300cbe131678b8b4d1fd44e8aaa884636c6799af67b379408a96a9e5697",
+      "sha256": "f5ec8e1873b4697bfa91f7a641f2d4697cb8151aed142be256c058ee25a506ca"
+    },
+    {
+      "path": "sounds/mxblue/release/ENTER.wav",
+      "source": "src/assets/audio/mxblue/release/GENERIC.mp3",
+      "sourceSha256": "243e8300cbe131678b8b4d1fd44e8aaa884636c6799af67b379408a96a9e5697",
+      "sha256": "f5ec8e1873b4697bfa91f7a641f2d4697cb8151aed142be256c058ee25a506ca"
+    },
+    {
+      "path": "sounds/mxblue/release/BACKSPACE.wav",
+      "source": "src/assets/audio/mxblue/release/GENERIC.mp3",
+      "sourceSha256": "243e8300cbe131678b8b4d1fd44e8aaa884636c6799af67b379408a96a9e5697",
+      "sha256": "f5ec8e1873b4697bfa91f7a641f2d4697cb8151aed142be256c058ee25a506ca"
+    },
+    {
+      "path": "sounds/linearred/press/GENERIC_R0.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "ea29f6b372d218b715810edf830b9dc9eaeba9edc911d3edd37bc1511df15694",
+      "sha256": "698065ba6e0fdbe0065b73b2bceb041cf7b31aa62efa0b3dee3a1e66e6bfb23b"
+    },
+    {
+      "path": "sounds/linearred/press/GENERIC_R1.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-down-4.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "4d980f55d372cdd79b605e2ee79431334771716158e0bab5c11b8bd562484ae8",
+      "sha256": "3dfd2993b8aeb6b82140f1a107251743badac0744482802396ae5a6a7513992f"
+    },
+    {
+      "path": "sounds/linearred/press/GENERIC_R2.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-down-7.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "0684e375b16c3eeec42d29cfa1ad3bffdfb7fcc17736e35237fa69ae3a399853",
+      "sha256": "e8b9f5ed2e4351de0576f9f6a1a030523a2accfbeb85ca60380ac38ee3ff8d6b"
+    },
+    {
+      "path": "sounds/linearred/press/GENERIC_R3.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-down-10.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "bb699b74040527f9eea82b7257e72e4dc6a4ba721581d0b47cf658f9ecc6aad9",
+      "sha256": "2fbcbd565f63773f314bf6e84fc82c9bb0d4a30e8c6a59c55457b9dd87d8251e"
+    },
+    {
+      "path": "sounds/linearred/press/GENERIC_R4.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-down-13.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "5fd6cb0e7a409cc949ead13d03bf4bc851302fc3da1ff6c38e51e355e89018e8",
+      "sha256": "b8b5cf96702c710339c206870314d0e86e4743925e238e13448370a1598f8f30"
+    },
+    {
+      "path": "sounds/linearred/press/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/space-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "37511b526fa92d2caba06291603664ed2d5b4ad9ce567f2aaf14e4c8e3f3c4f9",
+      "sha256": "209b637647b99369b167d25e0c76f5cb1098f3d8ab510d975589d4a55c5ce6eb"
+    },
+    {
+      "path": "sounds/linearred/press/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/enter-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "bc8d832141bc7967b29ae56348a8429b3e336356f3a8fe884c99e7f71f1adafa",
+      "sha256": "200c2b70903fed25ce9f604d4dc483ea6ea4fc8753d11aeee79ce5d0906a19f7"
+    },
+    {
+      "path": "sounds/linearred/press/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/backspace-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "2894956538fbc951130a179d02e0b8700a1954840775397ac041469b09cbb23d",
+      "sha256": "fa42ced4633b854f217e0cacfe3daa2bdffac7c583d90de732b0c4827b2c04cd"
+    },
+    {
+      "path": "sounds/linearred/release/GENERIC.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/key-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "298470b172cdab2ae0b72814a1cde44a27f544c069722c6d99a2fca5f9963f26",
+      "sha256": "27f825f7b89065f7aab73ae1caa94cf84a607f4d36155d7d0ebc3717b9c81857"
+    },
+    {
+      "path": "sounds/linearred/release/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/space-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "43a6fb5918e30fd31333dae742bbbc08745bb440c0bc3feff4e75f44717122b5",
+      "sha256": "93f0f876e24600bf96497b278dc77c7fa1f45b98300a7eecfd0ecfddce5f0918"
+    },
+    {
+      "path": "sounds/linearred/release/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/enter-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "455fe484981986b531c8e9bc89044d7247016b0216ad37bd57b13ec0ce2f989e",
+      "sha256": "fc33510f95fe666b0d2ca758875875795104acce76eab6b7e9985eed101bc6b7"
+    },
+    {
+      "path": "sounds/linearred/release/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/linear/backspace-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "a06bb6dfd4ce87adda1680451839ae49e49cfd85849c4e8372aa7e5b454ca614",
+      "sha256": "751d0f576456fb0fd00c8f28d6280ecdccdebc8c800dd5d0f25005a3b8fb884a"
+    },
+    {
+      "path": "sounds/clickyblue/press/GENERIC_R0.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "7d15dfb47fb1841e0180b6ccac1b15c00a95cc8b9ec533c5a18cf55105fc2bca",
+      "sha256": "4a000703a9ab46309a9a31afd42911c17d2edff78a5d9da74df943d8178bd11a"
+    },
+    {
+      "path": "sounds/clickyblue/press/GENERIC_R1.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-down-4.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "79e445d4b0a636efa48911ae4efc3ee87ed3f489655203ada25bc436538bdcb3",
+      "sha256": "f1a9fcaeb8eb42a2d9ee0d04e744bd713e69394e4cd926fa8ff902304a699718"
+    },
+    {
+      "path": "sounds/clickyblue/press/GENERIC_R2.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-down-7.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "58add06d903dbd4a83b2e5490dbf328e9e04156f616ae334c7ae5e088a2b3175",
+      "sha256": "fa8d2bc3d507807a8826f835fdb2a08c2a514b51456d8591541fb209f9989037"
+    },
+    {
+      "path": "sounds/clickyblue/press/GENERIC_R3.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-down-10.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "d10fd1abd4713dfec8755ba2114b3d7ec007fed7a457fe591192e244669c48a1",
+      "sha256": "fde4bdc0dcefecd4639a9f0e3194e2258c0ba1f38e7e93e272e31d0b7ba842fb"
+    },
+    {
+      "path": "sounds/clickyblue/press/GENERIC_R4.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-down-13.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "7f237ec785442e3c12c662c1cd7788171c83fc27bccb9c3a95d6df7e2ee7b714",
+      "sha256": "9ff00fe24d266c028bcab5c995f34fe7d51f359358efa0719ee0ad79e9ce83c2"
+    },
+    {
+      "path": "sounds/clickyblue/press/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/space-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "c6cff15bf908ed66a132ab72b493a759196b689f1d69d031a77fbd699d42de91",
+      "sha256": "7ec836c8c3fb6c475693936cbe249e156feb10e8a84c46d57df4eb41d757888e"
+    },
+    {
+      "path": "sounds/clickyblue/press/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/enter-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "e0e38e73d73de0de769543eb766cfc85b319069b20aecbe48184d9c99be1a04a",
+      "sha256": "f3c55c40119762cd3fae611859fb7253e771a0e5ab7265ac9c0fd6733a3bf33a"
+    },
+    {
+      "path": "sounds/clickyblue/press/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/backspace-down-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "93610c5394c4e403c632fe08e1db80ec4644679cc859991f7c4aa98f171e6a8b",
+      "sha256": "0c1d98f5e4d0200cb310a26a1df409110358cfd7ec4a6ed4dac6375ec1264f50"
+    },
+    {
+      "path": "sounds/clickyblue/release/GENERIC.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/key-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "eba0546897701010dc74f67b5bcbd93178b3ffa3fc1bb85c98c903e70c9d3403",
+      "sha256": "98430415b9c13f9408c2b2d0a273cea7831c7b7d78a78015b29e3cef426db9a0"
+    },
+    {
+      "path": "sounds/clickyblue/release/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/space-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "b8e9e0101cb07ee2bc783c34be8aa9e24c2020bf638358afe02092d691ee8153",
+      "sha256": "3958669da658ee2165880c3f8c9875bd5c799c022497738ba34a377bc7e2fe20"
+    },
+    {
+      "path": "sounds/clickyblue/release/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/enter-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "8155746db8732780d30223a43124a8c5d836d85b46eec9a6a4e30bdd95eef980",
+      "sha256": "27af0ca8ca0c4a12a0bfbcb0b97b9e51a78a500d827161ce34e0c45032c07ee2"
+    },
+    {
+      "path": "sounds/clickyblue/release/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/clicky/backspace-up-1.wav",
+      "license": "MIT",
+      "author": "Sony Corporation",
+      "origin": "https://zenodo.org/records/16564409",
+      "sourceSha256": "ac3b1073194a2c92b4a61a04b74f167456f418abfbdba64344419440d3d61107",
+      "sha256": "6e602a9c30c46b759790c1fc1421fae6d468c15bb44f398c777ba4dc9e4e03d3"
+    },
+    {
+      "path": "sounds/condenser/press/GENERIC_R0.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-down-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "55a067b9f00dc99eb77391d91408b10ccef5f1f8382921e85acd09272ac1cec9",
+      "sha256": "976ddd16a0c147d41b9b493019a11af92567f0e6c287a8f67585b97aa534ea50"
+    },
+    {
+      "path": "sounds/condenser/press/GENERIC_R1.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-down-4.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "cda84ac6ae371b5a9d105b6ba7da74c2e72fa056ccb6911efd2720b1755bb2e2",
+      "sha256": "d3c990ed2e297d35d69b4edb27dc612940f1852d9a5d67cf1f72f390db60b562"
+    },
+    {
+      "path": "sounds/condenser/press/GENERIC_R2.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-down-7.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "55887119f361f28d29086ebfd1fa155f7be12629f0ff642c9933828f6855da11",
+      "sha256": "7293e688665c2fbaa2ffd2296a848f4230627a726104e5b1dd828f64eca42018"
+    },
+    {
+      "path": "sounds/condenser/press/GENERIC_R3.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-down-10.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "88a25b6e832dbbc1ed602e2d4f9ac3397907dae6c964df0df7208f851ba9145c",
+      "sha256": "67d6e11612caed403ed9ef2b80f62077bc33527c392dda7133c015033986c1bf"
+    },
+    {
+      "path": "sounds/condenser/press/GENERIC_R4.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-down-13.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "0432f54bce1f61aaddff93f6cb857240a77a0b523c6276f0f5d9d012b5c9515b",
+      "sha256": "eb758dc4932a8a2c096d69d782a09b390c6137d4d5b697e80f22b24456579b50"
+    },
+    {
+      "path": "sounds/condenser/press/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/space-down-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "28b231667db8a751833f696712fa3007c07aa6b3a9419b7923b88f57b58fc5b6",
+      "sha256": "7089549b4b89401fd221834087e449945341e6ae09cd837808afbee5c15d8f28"
+    },
+    {
+      "path": "sounds/condenser/press/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/enter-down-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "6b5af8afdc38e6b34eb0e1c457c5388d87e8b387516c290624d7b0d0acf39ce7",
+      "sha256": "873ced4efcc835c3885044279eed0630fce6b273e9d112a88f4e0ce9a5d8a9a2"
+    },
+    {
+      "path": "sounds/condenser/press/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/backspace-down-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "23aeeac8119c89396580b512c4d7ddf42ec9da6305a8df9d4af7be46e7a63ef3",
+      "sha256": "800423f3e5ed50d891be78e8f7e6515102f7828eff13da67ee0aca70c6b03b4f"
+    },
+    {
+      "path": "sounds/condenser/release/GENERIC.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/key-up-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "33a14dce22dc1962b50840b9f3f7d8aed88d516eb5d75d43804ee14b23f99428",
+      "sha256": "062d42f14048403df3e5c87f96eb5bea64f6ec550cbe9f7d5a5fabf7bb1877e9"
+    },
+    {
+      "path": "sounds/condenser/release/SPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/space-up-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "e291a2ce5db1c3572d4689271aabf3812d76bba7ce255fda29a2ec3b0394c2b7",
+      "sha256": "f4a628303601a780511c8f1abae053e601593896c912e3ce41847c8f352b97e8"
+    },
+    {
+      "path": "sounds/condenser/release/ENTER.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/enter-up-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "5ce04f5b51e51e01da35595433d59541a1d12baf1fffe88f3a45857b48f1d5f6",
+      "sha256": "4addb7dea7615d98547d8ed9934efd2953e690983cf32b777585336e9b302b21"
+    },
+    {
+      "path": "sounds/condenser/release/BACKSPACE.wav",
+      "repository": "https://github.com/gabrimatic/switchtone",
+      "commit": "bff9bd0c5ba75733ed4333ba276bf126993c2b17",
+      "source": "Resources/Sounds/tactile/backspace-up-1.wav",
+      "license": "CC0-1.0",
+      "author": "Dustin_Davis",
+      "origin": "https://freesound.org/s/399603/",
+      "sourceSha256": "33ee3f84a642dc110f9ac8cce82b0ec3ed0322f485a6f5bbe44b6120c871d386",
+      "sha256": "71786dcaba602382acc1be257203e361b4d075ec31e4cfd3b37385feef8aceda"
+    },
+    {
+      "path": "sounds/mxclear/press/GENERIC_R0.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-01.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "c0d0791409770bb3af91d0b107336128cc7ade0099eac570d6977f0db8e7e27c",
+      "sha256": "5001d88c1e2acc003b3cca6fabb4632af110a0fef2b10041114f0f42bdc05563"
+    },
+    {
+      "path": "sounds/mxclear/press/GENERIC_R1.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-02.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "9a1edaa4b1fd62bedd56218e8ee0d2a9493b98d071ad09c76f0fdf33f497fb60",
+      "sha256": "6d4dd4ee213636051d35f37f2bf135b342d4be377722f2dded949d6f256c3878"
+    },
+    {
+      "path": "sounds/mxclear/press/GENERIC_R2.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-03.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "323cba8ee22c5262c8ef82b674cbf74e4c1b8fb0f94c76b424f3c078d1bd7a55",
+      "sha256": "7dd575fcc8a00745df4b2dbe193dd57daaf23e0fdff7b70985fc6a57e58ea55f"
+    },
+    {
+      "path": "sounds/mxclear/press/GENERIC_R3.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-04.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "55949cbb4ee5f2573d33884ad5d8c1d99a9c8e4fc94839851fe5b63fca4d6902",
+      "sha256": "51e5e4163a2b5780caa44fb5d172fb4ce3afe3f9e66aa30791c29a215a38cd95"
+    },
+    {
+      "path": "sounds/mxclear/press/GENERIC_R4.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-05.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "13525dd9fbd2f629a1445e2c8fa1e0bb96f8b37878149a07f6dd98e5dd5d4f2a",
+      "sha256": "82a2f53d8f46adc1a47a6362d074cf3d80ccfa1b89b55f9bf014ac199511c67c"
+    },
+    {
+      "path": "sounds/mxclear/press/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-06.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "0aed3fa23170d64d3c9debf2683dd4d1c2b6c194d3fd26c78da2f0b5ac824588",
+      "sha256": "10211eae40f72dae4f24cc0d6795e2255c14585b90b961590a542cb7631903eb"
+    },
+    {
+      "path": "sounds/mxclear/press/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-07.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "4eaf61ad0fd7e12dcf1679a06d32970e7967ed3b7d6cfdb1b2f31b3a6b78303e",
+      "sha256": "fee39a293d35729dce8c05e47d6d7ea7a3a9d18309fb028e4f7b8e60059676af"
+    },
+    {
+      "path": "sounds/mxclear/press/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/down/press-08.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "da1b1dd1895d9414d530aed0152967161d3b2f6c06245d232503e7e8244809d0",
+      "sha256": "fba39b3393c427dceb4efb37c630a2b32bdf5ccfbdbcdbecf27a6258ac34aff5"
+    },
+    {
+      "path": "sounds/mxclear/release/GENERIC.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/up/release-01.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "8a8dcd85a3d7acb37765b6164502b982d241b7b152a27f846715edcf1c66a387",
+      "sha256": "a9f90a5fbf5936409855833ced66a3605fc870a3fb9c866514e79349b44c47b1"
+    },
+    {
+      "path": "sounds/mxclear/release/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/up/release-02.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "f98ebd45c7e9d5a4e6d12c59dfabe59b485bce63302ccc6b5138fdb400ff9b09",
+      "sha256": "371e6d555b2b84520fe0cdc441f3fcaf794f3a5f7383c4a6eb638c6caaf06de2"
+    },
+    {
+      "path": "sounds/mxclear/release/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/up/release-03.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "de807618336fe2de5e389fae2e52b9fceca9f7726758c27e5d5aa96edb52da68",
+      "sha256": "4a9df14ee94754998f2a707f3267a0062665b4fb07808876923359ea7dea0f1d"
+    },
+    {
+      "path": "sounds/mxclear/release/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Clear/up/release-04.wav",
+      "license": "CC0-1.0",
+      "author": "humi74",
+      "origin": "https://freesound.org/s/412926/",
+      "sourceSha256": "57c53af2c1d4bf93fc9a9e3dd33162787c766a67b171799f29e3860156a18928",
+      "sha256": "a0078111bdc95cbec7f1d967229034eb51354cf09521e0ac5f214f56ab1bc8a3"
+    },
+    {
+      "path": "sounds/mxred/press/GENERIC_R0.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-01.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "ed3b01071bc5e45934ce9a2e9b8124ed7167b525db73cd3bf4101023cf5cc80f",
+      "sha256": "9468ef64677e1011191709382e0328558446accb84f21bdfe3c0b603bcc6c4ee"
+    },
+    {
+      "path": "sounds/mxred/press/GENERIC_R1.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-02.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "d9c2b4e68d21dd6bbf2a62c027b30bbff027534702f97f21027dd41097108005",
+      "sha256": "865caf39b8f1935f7a6d42b1df010c5fc47fac17b0ca4aa9bf44433615356702"
+    },
+    {
+      "path": "sounds/mxred/press/GENERIC_R2.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-03.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "97e850c9401d09d2c4fb1625a4ca5d6d5c2c57e6c42f6b9a8ee07d8f1762be80",
+      "sha256": "aea81c382f62a2836299bca85063191b69a3a5b5b939433934dcd65c09662e49"
+    },
+    {
+      "path": "sounds/mxred/press/GENERIC_R3.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-04.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "7d2837d3b9df491611d6d70315fa1ff41d09cdd394646a34b2e006a09e157a51",
+      "sha256": "e90fa3804cccbbeab1d6cd8191a986f994cef43fe71bd7f861797fe8515deddc"
+    },
+    {
+      "path": "sounds/mxred/press/GENERIC_R4.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-05.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "e431a9bf297c219b44ad4d1a0d8010d0857b261aef2925e550857205e05e7dd0",
+      "sha256": "7f1408de23d3c4bc8675ee9498e326ebe3db3f2de6bf3d9f287c59b1b20c412b"
+    },
+    {
+      "path": "sounds/mxred/press/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-06.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "00759eeac57f8492342789b532d1c05a429ac3a2864ce86f6f048d7a52419450",
+      "sha256": "6101ba8788f9998b03d92a2b94d8e953832fb6edf5c091dc9039acbf232de614"
+    },
+    {
+      "path": "sounds/mxred/press/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-07.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "e90c9d7ca79936316de63744295eb461eaa1952b23199b04fd0eabef353f595d",
+      "sha256": "6525790bb2dde97ba58ea8b5fcafe2b1187d3fc9722a64d52ca6b20929473cf2"
+    },
+    {
+      "path": "sounds/mxred/press/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/down/press-08.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "29dbdcdf0e3c9d5753d5d64c2d0b249597ba05ef280369e74ac4e6ef853d6e49",
+      "sha256": "c484d9d31f5d79cab00b8a44492692c4ae5af43c6f59db5f7afd76193f1c6757"
+    },
+    {
+      "path": "sounds/mxred/release/GENERIC.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/up/release-01.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "a7015f07138218d8f3327df75eb90ccca4042ccb29b0c0125807da4e37fd1782",
+      "sha256": "69a697faf93ccbc6879bb5399962736706e47943f23ad1760076e2d635e42700"
+    },
+    {
+      "path": "sounds/mxred/release/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/up/release-02.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "5a0728e5afaad35481ec782e4af2c74eecc8f4261b2c6f9dcce726d2e39a613c",
+      "sha256": "e4a889e024e80f7a7441f34353dffafd162fa6f6d5aa8296bae08c6c67f13ce8"
+    },
+    {
+      "path": "sounds/mxred/release/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/up/release-03.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "459bfe0d4b4d68300c465ba63237cd01dfac9d1adda28922f3273949c4d1e7b7",
+      "sha256": "b0f86a9caa229aaa2b8816d3e1c0566a3d73adf152ddc6cdab35dad0b1295f3c"
+    },
+    {
+      "path": "sounds/mxred/release/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Cherry MX Red/up/release-04.wav",
+      "license": "CC0-1.0",
+      "author": "handygaber",
+      "origin": "https://freesound.org/s/499773/",
+      "sourceSha256": "0945f0f71d782a50d79f1266f050b5498c77bf4adbe994cc06f0b0e5c92f1026",
+      "sha256": "0a1e8acc7273a4c9712fd8ca536c6dc74fe3dac9951fbf7221fdd0c56d71822e"
+    },
+    {
+      "path": "sounds/gateronblack/press/GENERIC_R0.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-01.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "4886b4cc145a96aa7393907896bacf92fea5eba1b405e4ff74bcf0b0ec5db681",
+      "sha256": "5e8aa3afa22b7de12649b14cbc80060d4d2e12c55abb4774e44bb4aa297f9a65"
+    },
+    {
+      "path": "sounds/gateronblack/press/GENERIC_R1.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-02.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "cb33efe5f00efce66806e29408a97107ba6ff059efd21aa2ab9011b4db586195",
+      "sha256": "efa8e9595d61783b27e7a9abc42df08f9b84688249d5562a12af6f0e2ab8eae0"
+    },
+    {
+      "path": "sounds/gateronblack/press/GENERIC_R2.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-03.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "e8427cb180bd2a64ab5a627baf71d4fbac06acc572b18a73fea2e0ce72371fb7",
+      "sha256": "85a3b310e3ba554cbb760aaa4af92213b8a3f7eb691be74bdbb0ef8b43003107"
+    },
+    {
+      "path": "sounds/gateronblack/press/GENERIC_R3.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-04.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "780a3777500e15479012018180c8783953b9430e04b3661ee9c4774dae0eb107",
+      "sha256": "13853c52af4f1d49287ac725caa4eec57d3feacaa44d7b2481084389b1c1c2f5"
+    },
+    {
+      "path": "sounds/gateronblack/press/GENERIC_R4.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-05.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "5bd23493f9d8acf43086461db777375a430b9deb2827534dd93c4520c38989a5",
+      "sha256": "610f165d0b64d398b704b2b9c35ef097aa83e5b934ee6d389f1cfb75e2645743"
+    },
+    {
+      "path": "sounds/gateronblack/press/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-06.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "567496499a109308c2a5c799c73bbf74749793e7f957fab82174ca0c5fedac65",
+      "sha256": "2a563ef948e71290bfd69e6c9a94284846ed4c5a8da2ab4c11b9a89b56c4e71d"
+    },
+    {
+      "path": "sounds/gateronblack/press/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-01-p97.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "a95b82c406d4a382a81acdda700cef8fd1d3bdcfa32aa9f5cdd33397fc29109e",
+      "sha256": "fde6b0ff2614a209761bdc83d082afecc8ed49af113963afc88bbae2284bb204"
+    },
+    {
+      "path": "sounds/gateronblack/press/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/down/press-02-p103.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "da5bbaf6434af3b2b009afd29c162f22d5d71557a7b0f2a60f3a1fb24ce096fb",
+      "sha256": "19a68e418980abfdafba024aab200c3d62fa48013e70bd6e4b5cf2d8b9ef760c"
+    },
+    {
+      "path": "sounds/gateronblack/release/GENERIC.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/up/release-01.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "5a7900a2f7889bb6beba7152d6fb6f7c3d5314005c0e7f8511fefc08c517f124",
+      "sha256": "2a75cb74d5e24a894d7994d0488d9b421d2d2103c91920231d727078b078f333"
+    },
+    {
+      "path": "sounds/gateronblack/release/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/up/release-02.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "4536b43c95ad01e6ef48701df6529dbb0ce37e30641dba4a98026a97378976d9",
+      "sha256": "ac80698fc30a809c51cd3aa3b57dd5e3adef68747255cd3a5f4788c0243e3722"
+    },
+    {
+      "path": "sounds/gateronblack/release/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/up/release-03.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "bf1fc49880ec6fd275218ff0ec257c9b6013c513fdd8812a923b951051badffc",
+      "sha256": "e9c14b56572fbaa83e7f929120c954d159fd43de392994ca31c25d9b47ef56be"
+    },
+    {
+      "path": "sounds/gateronblack/release/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Gateron Black/up/release-04.wav",
+      "license": "CC0-1.0",
+      "author": "el_boss",
+      "origin": "https://freesound.org/s/643559/",
+      "sourceSha256": "f0629889adffe149c3b0748d6beec84eeca7f0de7f359557f4c8d3a2d6cec053",
+      "sha256": "807a3b070f9ce1293f526bc0fcdecec0b35f7d4cd6a4c16b6bf723a833a9aace"
+    },
+    {
+      "path": "sounds/kc1000/press/GENERIC_R0.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-01.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "d91ca06613f3ac0e6ee214d690b0ac0277d652055867a9753dcb7449b061231d",
+      "sha256": "123a3b94e00205ec988036f73cc69649a416718499c7b2b5387e37b5387b7941"
+    },
+    {
+      "path": "sounds/kc1000/press/GENERIC_R1.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-02.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "dd34ba8029c73b21a3b5791b14ab63c99ef6f034757686758d471bccc9f9b105",
+      "sha256": "76d886e9f176cfe7a04b353ad9251679148005108a0c5630a5117390336f71d0"
+    },
+    {
+      "path": "sounds/kc1000/press/GENERIC_R2.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-03.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "07f4c01d4ff873f5d297d0f61f9b1c0994164fe07551dfcd62a3b0bca24b97e3",
+      "sha256": "3e072a34a40a9e7c157b32dc0dbe629ade1b443d880dd88d9109538f3bb67167"
+    },
+    {
+      "path": "sounds/kc1000/press/GENERIC_R3.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-04.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "a5b31fe8f8961110b00a554c8d8826798c9cf8a6ff4117dc81397e3747b1cf0a",
+      "sha256": "c82c3fa92aba55715e059dbd9c92add43835423051a97dda621fbc0d44328e54"
+    },
+    {
+      "path": "sounds/kc1000/press/GENERIC_R4.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-05.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "e2e9f1fb902de28fffc00524706d1c9de14f3cd29b133fbaa82867e613cd4bd6",
+      "sha256": "59540155a30ad658f499a64b5794edef2d5d542c79b9637b6ab9848749581217"
+    },
+    {
+      "path": "sounds/kc1000/press/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-06.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "6783a77ce44e4aa459ece2bc7c3973e3300ab4384e576e653809623bc71bb32e",
+      "sha256": "e70256dd0364726ebcda052ecc92109563cbc110655591d0eaa028c51823e9f4"
+    },
+    {
+      "path": "sounds/kc1000/press/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-07.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "4d1d42f2aaef053b50b1d889e43c3a0eda23b38c9281cbda4ce1660dc4c885d8",
+      "sha256": "949465c66c0b76836bad0fa561bb18533a17ae95c754ef9499bf92e2cdbbc890"
+    },
+    {
+      "path": "sounds/kc1000/press/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/down/press-08.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "90d4f36e37be6cf466f8087149614539d49ed34913ba3ab15388f18b7587fb8f",
+      "sha256": "e4991570e830fb56fd38c075b133f2c37b25deeb7e31cee3ba1097cdb43112ff"
+    },
+    {
+      "path": "sounds/kc1000/release/GENERIC.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/up/release-01.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "8830cb1817af42d32cb55f7699bb6e41a3bef1a2197d7819e5655c012264e05f",
+      "sha256": "2aad793e4e59dbfd239c10566d018e3a1b8f53a897699cf86146a4b2fe056c94"
+    },
+    {
+      "path": "sounds/kc1000/release/SPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/up/release-02.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "f2b3aba63113120f7b7022c4da33a8a73c264e13dee0745ceac74f8f03923605",
+      "sha256": "0809b23e85328d7577009610eddba31718971c709a3ba8bdfc4fd7545489be80"
+    },
+    {
+      "path": "sounds/kc1000/release/ENTER.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/up/release-03.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "abba3d293a1b4f2f92c918e3ef6d6d5d8ca6b6792127ad760e6359b7d16a14a1",
+      "sha256": "91b0a08c8215f74ae5cc0c194ba0475c86e7153b4249a4ae43108a24a8121a72"
+    },
+    {
+      "path": "sounds/kc1000/release/BACKSPACE.wav",
+      "repository": "https://github.com/abraraltaf92/mechanify",
+      "commit": "502e480431dd6bde12821eabfc38acd5b1d35491",
+      "source": "Resources/Profiles/Classic/up/release-04.wav",
+      "license": "CC0-1.0",
+      "author": "unicaegames",
+      "origin": "https://opengameart.org/node/122745",
+      "sourceSha256": "b0d879b7deba256f60eb1fdac33194495ef2e3d3f4e34671539c82e613c6ad7a",
+      "sha256": "08545f5fee6fc04997d5a82d71680034010e9c4f402fe8f88e4a03416495df7a"
+    },
+    {
+      "path": "sounds/desk/press/GENERIC_R0.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "bd0bf47b42eadb6991f8e0ccc849af9a0d55d59d87297ab323348090332f3e73",
+      "sha256": "7ebc13610289f2690927da6462741702a6f4d31c7854c499c810c3f6f88fda16"
+    },
+    {
+      "path": "sounds/desk/press/GENERIC_R1.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-02.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "ec4d29b88d66d478e269d15456a9bec695fd8efd03ecbe04ac3c9595733443b2",
+      "sha256": "fc85028517f94ef46f265a5dffa432ff67578cdff30ab33bad43bb69d7b7a512"
+    },
+    {
+      "path": "sounds/desk/press/GENERIC_R2.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-03.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "22c487818377e3bb7438e5001bc51b48a69e9a9943127d8054fa47cc9bc868cf",
+      "sha256": "22706549c8e217f6ced94fcbf5d0a56d158829b2a99b5b52dab7426615871065"
+    },
+    {
+      "path": "sounds/desk/press/GENERIC_R3.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-04.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "78fcafd0fb787180d4bc3d3e6be38deb7fe8223ab210efef8ccf1d04b9ff47a6",
+      "sha256": "f6c1c994b9d3685d7b3891c91b1f74c3a4448af0e45a8d38fef2287e6056ee38"
+    },
+    {
+      "path": "sounds/desk/press/GENERIC_R4.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-05.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "0be1fe122b8da67c0ce97ca2b098dc2626513f007341250ea7e6feed0a4a8d92",
+      "sha256": "57883ae57f46d49ea01c5955809e011912fced47e514f8ca064d00dc4fc665dd"
+    },
+    {
+      "path": "sounds/desk/press/SPACE.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/down-06.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "2c3509bd80ebec134a2276a8cb4411773ac0331894fea056efb182935413cb2d",
+      "sha256": "d7ef08fdad5f32bb972958de765aafbdf4e41b37048e9d2ea3543f1d6150c795"
+    },
+    {
+      "path": "sounds/desk/press/ENTER.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/enter-down-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "bc86b5849da5b66aae8a4be128c39de4d74370fde9b233e210132dd2c4a9169d",
+      "sha256": "c684be9ed45cd47ba9c4162df012486943b25629cfa3a03afe7c043419e6024b"
+    },
+    {
+      "path": "sounds/desk/press/BACKSPACE.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/backspace-down-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "11bbfea9c55a902acdf5360a32d7e0a3d4f36fe4cfc2a8fbec04bc85f089c0d4",
+      "sha256": "13f69eaa4bba4430fd491273508ae51e267b449fdb59f7ee34c6a6616be787a8"
+    },
+    {
+      "path": "sounds/desk/release/GENERIC.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/up-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "a66a6563a1f8393e4dbd0cad3cccc14e646839bb1c8074d7685ee1592ee583af",
+      "sha256": "178c7333de9d7472746b771b1fda1589ecee816e275fce1ed3a88ddc19279eae"
+    },
+    {
+      "path": "sounds/desk/release/SPACE.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/up-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "a66a6563a1f8393e4dbd0cad3cccc14e646839bb1c8074d7685ee1592ee583af",
+      "sha256": "178c7333de9d7472746b771b1fda1589ecee816e275fce1ed3a88ddc19279eae"
+    },
+    {
+      "path": "sounds/desk/release/ENTER.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/up-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "a66a6563a1f8393e4dbd0cad3cccc14e646839bb1c8074d7685ee1592ee583af",
+      "sha256": "178c7333de9d7472746b771b1fda1589ecee816e275fce1ed3a88ddc19279eae"
+    },
+    {
+      "path": "sounds/desk/release/BACKSPACE.wav",
+      "repository": "https://github.com/zordhalo/clatterbox",
+      "commit": "0b6049a7a1ce267c84f9c49d18b3ae2292914ea1",
+      "source": "src-tauri/resources/packs/tactile/up-01.mp3",
+      "license": "CC0-1.0",
+      "author": "StavSounds, Foxfire-, alpinemesh, yottasounds",
+      "origin": "https://freesound.org/people/StavSounds/packs/42151/",
+      "sourceSha256": "a66a6563a1f8393e4dbd0cad3cccc14e646839bb1c8074d7685ee1592ee583af",
+      "sha256": "178c7333de9d7472746b771b1fda1589ecee816e275fce1ed3a88ddc19279eae"
+    }
+  ]
+}

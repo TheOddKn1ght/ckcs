@@ -1,17 +1,18 @@
 # CKCS
 
-Mechanical keyboard sounds across applications. Includes 13 recorded presets and a tray menu for macOS, Windows, and Linux. Sounds and settings stay local; no typing history or telemetry.
+CKCS adds mechanical keyboard sounds as you type. It runs in the macOS menu bar
+and includes 46 presets. The menu controls sound, volume, preview, and launch at
+login. Audio and preferences stay on your Mac. CKCS keeps no typing history.
 
-Choose a preset and volume in the app. Closing the window keeps it in the tray.
-
-- macOS: grant Input Monitoring permission.
-- Linux: follow [keyboard access setup](docs/linux-setup.md); do not run as root.
-
-Requires Bun 1.4.2+, Rust 1.99+, and [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/).
+CKCS supports macOS 13 and later on Apple silicon and Intel. Build with the
+Apple Command Line Tools for Xcode 16 or newer.
 
 ```sh
-bun install --frozen-lockfile --ignore-scripts
-bun run desktop:dev
+./scripts/build-app.sh
+open dist/CKCS.app
 ```
 
-[Build instructions](docs/build.md) · [Recording credits](src-tauri/assets/CREDITS.md) · [Dependency policy](docs/dependencies.md)
+Allow CKCS under **System Settings → Privacy & Security → Input Monitoring** to
+hear sounds while typing in other apps. Restart CKCS if macOS asks you to.
+
+[Build and verification](docs/build.md) · [Recording credits](Resources/CREDITS.md)
